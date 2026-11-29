@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:44:35Z",
+  "generated_at": "2026-11-29T17:00:43Z",
   "states": [
     {
       "state": "AL",
@@ -113,7 +113,7 @@
       "state": "IL",
       "name": "Illinois",
       "poll_records": 0,
-      "state_legislative_records": 372,
+      "state_legislative_records": 412,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
