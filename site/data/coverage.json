@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:47:49Z",
+  "generated_at": "2026-11-29T07:44:35Z",
   "states": [
     {
       "state": "AL",
@@ -392,7 +392,7 @@
       "state": "UT",
       "name": "Utah",
       "poll_records": 0,
-      "state_legislative_records": 80,
+      "state_legislative_records": 118,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -401,7 +401,7 @@
       "state": "VT",
       "name": "Vermont",
       "poll_records": 0,
-      "state_legislative_records": 155,
+      "state_legislative_records": 157,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
