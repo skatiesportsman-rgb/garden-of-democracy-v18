@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:46:04Z",
+  "generated_at": "2026-12-03T21:38:15Z",
   "states": [
     {
       "state": "AL",
@@ -68,7 +68,7 @@
       "state": "DE",
       "name": "Delaware",
       "poll_records": 0,
-      "state_legislative_records": 228,
+      "state_legislative_records": 260,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
