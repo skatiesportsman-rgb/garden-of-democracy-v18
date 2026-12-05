@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:07:28Z",
+  "generated_at": "2026-12-05T03:42:28Z",
   "states": [
     {
       "state": "AL",
@@ -167,7 +167,7 @@
       "state": "ME",
       "name": "Maine",
       "poll_records": 0,
-      "state_legislative_records": 80,
+      "state_legislative_records": 92,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
