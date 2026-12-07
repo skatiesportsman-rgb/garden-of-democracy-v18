@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:58:48Z",
+  "generated_at": "2026-12-07T03:39:05Z",
   "states": [
     {
       "state": "AL",
@@ -95,7 +95,7 @@
       "state": "HI",
       "name": "Hawaii",
       "poll_records": 0,
-      "state_legislative_records": 201,
+      "state_legislative_records": 240,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -113,7 +113,7 @@
       "state": "IL",
       "name": "Illinois",
       "poll_records": 0,
-      "state_legislative_records": 443,
+      "state_legislative_records": 480,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
