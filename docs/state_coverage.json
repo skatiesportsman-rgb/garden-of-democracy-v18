@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:13:28Z",
+  "generated_at": "2026-12-08T18:51:26Z",
   "states": [
     {
       "state": "AL",
@@ -356,7 +356,7 @@
       "state": "SC",
       "name": "South Carolina",
       "poll_records": 0,
-      "state_legislative_records": 144,
+      "state_legislative_records": 158,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -374,7 +374,7 @@
       "state": "TN",
       "name": "Tennessee",
       "poll_records": 0,
-      "state_legislative_records": 196,
+      "state_legislative_records": 218,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -383,7 +383,7 @@
       "state": "TX",
       "name": "Texas",
       "poll_records": 1,
-      "state_legislative_records": 227,
+      "state_legislative_records": 263,
       "debate_records": 0,
       "verified_state_poll_coverage": true,
       "note": null
