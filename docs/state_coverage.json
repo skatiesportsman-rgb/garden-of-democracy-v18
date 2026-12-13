@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:31:35Z",
+  "generated_at": "2026-12-13T23:56:19Z",
   "states": [
     {
       "state": "AL",
@@ -293,7 +293,7 @@
       "state": "NC",
       "name": "North Carolina",
       "poll_records": 0,
-      "state_legislative_records": 117,
+      "state_legislative_records": 118,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -311,7 +311,7 @@
       "state": "OH",
       "name": "Ohio",
       "poll_records": 0,
-      "state_legislative_records": 279,
+      "state_legislative_records": 302,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -320,7 +320,7 @@
       "state": "OK",
       "name": "Oklahoma",
       "poll_records": 0,
-      "state_legislative_records": 72,
+      "state_legislative_records": 91,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
