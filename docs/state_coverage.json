@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:44:56Z",
+  "generated_at": "2026-12-17T22:18:41Z",
   "states": [
     {
       "state": "AL",
@@ -185,7 +185,7 @@
       "state": "MA",
       "name": "Massachusetts",
       "poll_records": 0,
-      "state_legislative_records": 277,
+      "state_legislative_records": 298,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -194,7 +194,7 @@
       "state": "MI",
       "name": "Michigan",
       "poll_records": 3,
-      "state_legislative_records": 199,
+      "state_legislative_records": 233,
       "debate_records": 1,
       "verified_state_poll_coverage": true,
       "note": null
@@ -212,7 +212,7 @@
       "state": "MS",
       "name": "Mississippi",
       "poll_records": 0,
-      "state_legislative_records": 196,
+      "state_legislative_records": 200,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
