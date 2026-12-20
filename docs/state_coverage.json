@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:41:25Z",
+  "generated_at": "2026-12-20T18:40:05Z",
   "states": [
     {
       "state": "AL",
@@ -32,7 +32,7 @@
       "state": "AR",
       "name": "Arkansas",
       "poll_records": 0,
-      "state_legislative_records": 70,
+      "state_legislative_records": 90,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -41,7 +41,7 @@
       "state": "CA",
       "name": "California",
       "poll_records": 0,
-      "state_legislative_records": 420,
+      "state_legislative_records": 460,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -50,7 +50,7 @@
       "state": "CO",
       "name": "Colorado",
       "poll_records": 0,
-      "state_legislative_records": 41,
+      "state_legislative_records": 77,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
