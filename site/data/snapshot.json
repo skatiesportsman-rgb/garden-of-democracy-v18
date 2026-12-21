@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:51:40Z",
+  "generated_at": "2026-12-21T23:09:15Z",
   "live_collection_verified": true,
   "data_note": "Every record is published, date-labeled and source-linked. Public API integrations are enabled only after a successful runtime ingestion; gaps are not imputed.",
   "polls": [
@@ -366536,9 +366536,9 @@
       "id": "pollresults",
       "name": "PollResults.org structured poll feed",
       "status": "operational",
-      "last_success": "2026-12-21T15:51:36Z",
+      "last_success": "2026-12-21T23:08:39Z",
       "url": "https://pollresults.org/",
-      "last_attempt": "2026-12-21T15:51:36Z",
+      "last_attempt": "2026-12-21T23:08:39Z",
       "last_error": null
     },
     {
@@ -366547,7 +366547,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-12-18T01:34:50Z",
       "url": "https://votehub.com/polls/api/",
-      "last_attempt": "2026-12-21T15:51:32Z",
+      "last_attempt": "2026-12-21T23:08:36Z",
       "last_error": "HTTP Error 410: Gone"
     },
     {
@@ -366565,7 +366565,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:38Z",
       "url": "https://api.open.fec.gov/developers/",
-      "last_attempt": "2026-12-21T15:51:36Z",
+      "last_attempt": "2026-12-21T23:08:40Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
@@ -366574,17 +366574,17 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:40Z",
       "url": "https://api.congress.gov/",
-      "last_attempt": "2026-12-21T15:51:37Z",
+      "last_attempt": "2026-12-21T23:08:40Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "openstates",
       "name": "OpenStates state-legislation API",
-      "status": "operational",
+      "status": "temporarily-unavailable",
       "last_success": "2026-12-21T15:51:40Z",
       "url": "https://docs.openstates.org/api-v3/",
-      "last_attempt": "2026-12-21T15:51:40Z",
-      "last_error": null
+      "last_attempt": "2026-12-21T23:09:15Z",
+      "last_error": "The read operation timed out"
     },
     {
       "id": "official-states",
