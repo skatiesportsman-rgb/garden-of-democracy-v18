@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:43:24Z",
+  "generated_at": "2026-12-21T05:56:49Z",
   "states": [
     {
       "state": "AL",
@@ -230,7 +230,7 @@
       "state": "MT",
       "name": "Montana",
       "poll_records": 0,
-      "state_legislative_records": 688,
+      "state_legislative_records": 726,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
