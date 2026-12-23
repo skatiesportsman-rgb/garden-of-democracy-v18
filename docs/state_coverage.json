@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:38:56Z",
+  "generated_at": "2026-12-23T11:40:45Z",
   "states": [
     {
       "state": "AL",
@@ -266,7 +266,7 @@
       "state": "NJ",
       "name": "New Jersey",
       "poll_records": 0,
-      "state_legislative_records": 461,
+      "state_legislative_records": 483,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -284,7 +284,7 @@
       "state": "NY",
       "name": "New York",
       "poll_records": 0,
-      "state_legislative_records": 325,
+      "state_legislative_records": 365,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -293,7 +293,7 @@
       "state": "NC",
       "name": "North Carolina",
       "poll_records": 0,
-      "state_legislative_records": 118,
+      "state_legislative_records": 124,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
