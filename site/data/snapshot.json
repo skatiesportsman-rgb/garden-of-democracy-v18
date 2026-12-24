@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:01:35Z",
+  "generated_at": "2026-12-24T17:22:15Z",
   "live_collection_verified": true,
   "data_note": "Every record is published, date-labeled and source-linked. Public API integrations are enabled only after a successful runtime ingestion; gaps are not imputed.",
   "polls": [
@@ -89501,6 +89501,137 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-2a81ca2459c38269885c60",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/30053e50-9e73-4f84-8e63-258d7aad53d7",
+      "identifier": "HC 8001",
+      "session": "2027",
+      "title": "honoring the life and legacy of Dolly Parton.",
+      "topic": "Representation",
+      "subjects": [
+        "House Commemoration"
+      ],
+      "classification": [
+        "commemoration"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/HC8001/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-c49f3b7040621639ad105e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/45c1c47f-7234-4924-873a-d3d8cf9acf31",
+      "identifier": "SB 6",
+      "session": "2027",
+      "title": "authorize tribal tax collection agreements for alcoholic beverage excise taxes.",
+      "topic": "Representation",
+      "subjects": [
+        "Alcoholic Beverages",
+        "Indian Tribes",
+        "Taxation"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB6/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-114aa20b5d39f3b9ad2560",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/4b722419-02e8-4524-b1dd-c9e10fd5c9d0",
+      "identifier": "SJR 501",
+      "session": "2027",
+      "title": "applying to the United States Congress for a convention of the states to propose amendments to the United States Constitution regarding the imposition of fiscal restraints on the federal government, further limiting the power and jurisdiction of the federal government, and limiting the terms of office for members of Congress and other federal officials.",
+      "topic": "Leadership",
+      "subjects": [
+        "Convention of States",
+        "Senate Joint Resolution"
+      ],
+      "classification": [
+        "joint resolution"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SJR501/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-2166c1c4299cf0694a0c28",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/273dfc13-7892-4790-a335-4d7fa12f24af",
+      "identifier": "SB 1",
+      "session": "2027",
+      "title": "amend the timeline for filing a fictitious name statement.",
+      "topic": "Representation",
+      "subjects": [
+        "Business Organizations",
+        "Trade Regulation"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB1/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e48e758ca2156ae516cb2e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/fe75398a-e80e-4f45-b52c-bcbc561d175b",
+      "identifier": "SB 13",
+      "session": "2027",
+      "title": "authorize an emergency medical technician to administer epinephrine and glucagon by the nasal route.",
+      "topic": "Representation",
+      "subjects": [
+        "Emergency Medical Services",
+        "Executive Request",
+        "Professions and Occupations"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24",
+      "updated_at": "2026-12-24",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB13/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-3f5f1baf3c463efcc6c142",
       "source_id": "openstates",
       "type": "state_bill",
@@ -90431,6 +90562,254 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-bddae71e5711c49d5b16cf",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/c9b1f2ed-b978-4a97-8571-aad40c49035f",
+      "identifier": "SB 11",
+      "session": "2027",
+      "title": "repeal the requirement for the provision of interpreter or translator services in contested case proceedings.",
+      "topic": "Representation",
+      "subjects": [
+        "Administrative Procedure",
+        "State Affairs and Government"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB11/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8b3cf7e56feb2ec704944a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/d8587d97-849f-4ae8-ab10-c7159ac9e17e",
+      "identifier": "HB 1005",
+      "session": "2027",
+      "title": "require the publication of reports on the website of the state agency producing the report.",
+      "topic": "Representation",
+      "subjects": [
+        "Legislative Oversight",
+        "Legislature and Statutes",
+        "Reports"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/HB1005/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-1186e83df652a595be87a9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/8b0fcf4b-42c2-4b4c-9aba-7a62fd2c9466",
+      "identifier": "SB 12",
+      "session": "2027",
+      "title": "revise provisions regarding controlled weapons.",
+      "topic": "Representation",
+      "subjects": [
+        "Crimes",
+        "Firearms"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB12/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-da1fcffd92ef8a1050b786",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/071101b3-85f4-4c9a-8950-c34212b96937",
+      "identifier": "SB 7",
+      "session": "2027",
+      "title": "extend the validity period of a driver license, an instruction permit, and a nondriver identification card.",
+      "topic": "Representation",
+      "subjects": [
+        "Driver License",
+        "Fees",
+        "Motor Vehicles"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB7/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-7cc9af56c8236a8b20ac46",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/2f75e986-fe59-450a-ad0d-2cdc2b31682a",
+      "identifier": "SB 5",
+      "session": "2027",
+      "title": "amend the deadline before which certain campaign committees must file a campaign finance disclosure statement.",
+      "topic": "Representation",
+      "subjects": [
+        "Campaign Finance",
+        "Elections",
+        "Political Committees",
+        "Political Parties"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB5/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4cf43cb50361b0f90b8b51",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/3fa69123-6c0e-4612-8008-258b0f13c1e0",
+      "identifier": "SB 2",
+      "session": "2027",
+      "title": "require the electronic submission of certain campaign finance disclosure statements.",
+      "topic": "Representation",
+      "subjects": [
+        "Campaign Finance",
+        "Elections",
+        "Political Committees",
+        "Political Parties"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/SB2/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-75d518df63bd8557abb32a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/8aa77613-cf55-4e7c-a909-c9edb593a816",
+      "identifier": "HB 1007",
+      "session": "2027",
+      "title": "revise county and municipal requirements regarding the medical cannabis program.",
+      "topic": "Representation",
+      "subjects": [
+        "Administrative Procedure",
+        "Counties",
+        "Executive Request",
+        "Medical Cannabis",
+        "Municipal Government",
+        "Promulgation of Rules",
+        "Public Health and Safety"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/HB1007/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8c08b2f17cc1ec7eb6fb26",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "external_id": "ocd-bill/f1f4d86d-8470-4220-b036-db2ceb482f38",
+      "identifier": "HB 1006",
+      "session": "2027",
+      "title": "to modify substances listed in Schedule I and to declare an emergency.",
+      "topic": "Representation",
+      "subjects": [
+        "Controlled Substances",
+        "Crimes",
+        "Emergency Clause",
+        "Executive Request",
+        "Public Health and Safety"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sd/bills/2027/HB1006/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b701c90c34c810ea19a92a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/65886cca-8c12-4d7b-b5ac-89e51fe361d0",
+      "identifier": "HB 52",
+      "session": "115",
+      "title": "Taxes, Real Property - As introduced, increases from $175,000 to $350,000 the amount of reimbursement paid on a property that certain disabled veterans owned and used as the disabled veteran's residence for all or part of the local property taxes paid in a given tax year on that property.  - Amends TCA Title 67, Chapter 5.",
+      "topic": "Representation",
+      "subjects": [
+        "Real Property",
+        "Taxes"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/HB52/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-eb2e2f897f11b41b3fa8ab",
       "source_id": "openstates",
       "type": "state_bill",
@@ -90531,29 +90910,6 @@
       "updated_at": "2026-12-22",
       "retrieved_at": "2026-12-22T06:52:58Z",
       "source_url": "https://openstates.org/mt/bills/2027/LC3216/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-2a81ca2459c38269885c60",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/30053e50-9e73-4f84-8e63-258d7aad53d7",
-      "identifier": "HC 8001",
-      "session": "2027",
-      "title": "honoring the life and legacy of Dolly Parton.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "commemoration"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-22",
-      "published_at": "2026-12-22",
-      "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/HC8001/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -91006,6 +91362,157 @@
       "updated_at": "2026-12-24",
       "retrieved_at": "2026-12-24T09:01:35Z",
       "source_url": "https://openstates.org/mt/bills/2027/LC235/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-056717adf1598ebc13488b",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/db9903a7-a3c7-4a57-b1bb-a537cef1f38b",
+      "identifier": "SB 36",
+      "session": "115",
+      "title": "Education - As introduced, deletes an antiquated section that required the Howard H. Baker Jr. Center for Public Policy at the University of Tennessee to, by December 15, 2014, perform a study on the economic feasibility of creating and utilizing a statewide comprehensive energy policy and submit its final report to the energy task force of the house of representatives. - Amends TCA Title 49.",
+      "topic": "Education",
+      "subjects": [
+        "Education"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/SB36/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-0e043bc53c7372890616a9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/b45caf06-016d-488a-9da7-31906f2223a2",
+      "identifier": "HB 50",
+      "session": "115",
+      "title": "Hospitals and Health Care Facilities - As introduced, requires a blood bank to comply with a physician's order prescribing for an individual an autologous blood donation or directed blood donation; authorizes a hospital to allow an individual scheduled for a medical procedure to provide an autologous blood donation or directed blood donation that a physician orders for the procedure. - Amends TCA Title 68, Chapter 32.",
+      "topic": "Healthcare",
+      "subjects": [
+        "Hospitals and Health Care Facilities"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/HB50/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-a38fb1f8c647cad02cd441",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/9864eae5-76a1-4305-a6f6-01ff03469e1a",
+      "identifier": "SB 35",
+      "session": "115",
+      "title": "Child Abuse - As introduced, enacts \"Nevaeh's Law,\" which creates a Class A misdemeanor that is committed when a person with a prior conviction for child abuse, child neglect, or endangerment intentionally fails to notify the parent or guardian of a minor who is not related to the person of the person's conviction before assuming caregiving responsibility for the minor; expands the persistent domestic violence offender registry to include child a",
+      "topic": "Housing",
+      "subjects": [
+        "Child Abuse"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/SB35/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-27cb52a3034d22b437f660",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/c02f7a6c-516f-41c5-b897-939902a6b8a8",
+      "identifier": "HB 51",
+      "session": "115",
+      "title": "Motor Vehicles, Titling and Registration - As introduced, eliminates the additional $100 registration fee for hybrid vehicles beginning January 1, 2028. - Amends TCA Section 55-4-116.",
+      "topic": "Representation",
+      "subjects": [
+        "Motor Vehicles",
+        "Titling and Registration"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/HB51/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6ee41fc1bc8e9177d14ef9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/903ccc2e-cd82-4fc7-8d0a-c4fdb65ba27e",
+      "identifier": "HB 48",
+      "session": "115",
+      "title": "Sexual Offenses - As introduced, expands the offense of grooming to include grooming a vulnerable adult; classifies grooming a vulnerable adult as a Class A misdemeanor or Class D felony. - Amends TCA Title 39; Title 40 and Title 52.",
+      "topic": "Representation",
+      "subjects": [
+        "Sexual Offenses"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/HB48/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-de9c41e81b7d7a87ce04ec",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "external_id": "ocd-bill/849abe7c-9f6c-4be9-a8c6-c513c3094da8",
+      "identifier": "HB 49",
+      "session": "115",
+      "title": "Sexual Offenses - As introduced, clarifies that the criminal offense of grooming a minor while in a position of trust applies when the person engages in a course of grooming conduct with intent to cause the minor to engage in simulated sexual activity that is patently offensive. - Amends TCA Title 39, Chapter 13, Part 5.",
+      "topic": "Representation",
+      "subjects": [
+        "Sexual Offenses"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed for introduction",
+      "date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "updated_at": "2026-12-22",
+      "retrieved_at": "2026-12-24T17:22:15Z",
+      "source_url": "https://openstates.org/tn/bills/115/HB49/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -92141,130 +92648,8 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/SB9/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-c49f3b7040621639ad105e",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/45c1c47f-7234-4924-873a-d3d8cf9acf31",
-      "identifier": "SB 6",
-      "session": "2027",
-      "title": "authorize tribal tax collection agreements for alcoholic beverage excise taxes.",
-      "topic": "Representation",
-      "subjects": [
-        "Alcoholic Beverages",
-        "Indian Tribes",
-        "Taxation"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21",
-      "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB6/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-bddae71e5711c49d5b16cf",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/c9b1f2ed-b978-4a97-8571-aad40c49035f",
-      "identifier": "SB 11",
-      "session": "2027",
-      "title": "repeal the requirement for the provision of interpreter or translator services in contested case proceedings.",
-      "topic": "Representation",
-      "subjects": [
-        "Administrative Procedure",
-        "State Affairs and Government"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21",
-      "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB11/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-114aa20b5d39f3b9ad2560",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/4b722419-02e8-4524-b1dd-c9e10fd5c9d0",
-      "identifier": "SJR 501",
-      "session": "2027",
-      "title": "applying to the United States Congress for a convention of the states to propose amendments to the United States Constitution regarding the imposition of fiscal restraints on the federal government, further limiting the power and jurisdiction of the federal government, and limiting the terms of office for members of Congress and other federal officials.",
-      "topic": "Leadership",
-      "subjects": [],
-      "classification": [
-        "joint resolution"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21",
-      "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SJR501/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-8b3cf7e56feb2ec704944a",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/d8587d97-849f-4ae8-ab10-c7159ac9e17e",
-      "identifier": "HB 1005",
-      "session": "2027",
-      "title": "require the publication of reports on the website of the state agency producing the report.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21",
-      "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/HB1005/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-1186e83df652a595be87a9",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/8b0fcf4b-42c2-4b4c-9aba-7a62fd2c9466",
-      "identifier": "SB 12",
-      "session": "2027",
-      "title": "revise provisions regarding controlled weapons.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-21",
-      "published_at": "2026-12-21",
-      "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB12/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -92288,7 +92673,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB47/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92314,7 +92699,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HJR15/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92340,7 +92725,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HJR14/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92365,7 +92750,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB32/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92390,7 +92775,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB33/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92415,7 +92800,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB30/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92441,7 +92826,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB34/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92467,7 +92852,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB31/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -96956,115 +97341,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-da1fcffd92ef8a1050b786",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/071101b3-85f4-4c9a-8950-c34212b96937",
-      "identifier": "SB 7",
-      "session": "2027",
-      "title": "extend the validity period of a driver license, an instruction permit, and a nondriver identification card.",
-      "topic": "Representation",
-      "subjects": [
-        "Driver License",
-        "Fees",
-        "Motor Vehicles"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18",
-      "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB7/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-2166c1c4299cf0694a0c28",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/273dfc13-7892-4790-a335-4d7fa12f24af",
-      "identifier": "SB 1",
-      "session": "2027",
-      "title": "amend the timeline for filing a fictitious name statement.",
-      "topic": "Representation",
-      "subjects": [
-        "Business Organizations",
-        "Trade Regulation"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18",
-      "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB1/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-7cc9af56c8236a8b20ac46",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/2f75e986-fe59-450a-ad0d-2cdc2b31682a",
-      "identifier": "SB 5",
-      "session": "2027",
-      "title": "amend the deadline before which certain campaign committees must file a campaign finance disclosure statement.",
-      "topic": "Representation",
-      "subjects": [
-        "Campaign Finance",
-        "Elections",
-        "Political Committees",
-        "Political Parties"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18",
-      "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB5/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-4cf43cb50361b0f90b8b51",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "SD",
-      "jurisdiction": "South Dakota",
-      "external_id": "ocd-bill/3fa69123-6c0e-4612-8008-258b0f13c1e0",
-      "identifier": "SB 2",
-      "session": "2027",
-      "title": "require the electronic submission of certain campaign finance disclosure statements.",
-      "topic": "Representation",
-      "subjects": [
-        "Campaign Finance",
-        "Elections",
-        "Political Committees",
-        "Political Parties"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "Latest action not reported",
-      "date": "2026-12-18",
-      "published_at": "2026-12-18",
-      "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:17Z",
-      "source_url": "https://openstates.org/sd/bills/2027/SB2/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-d800e85ded3d80814b413b",
       "source_id": "openstates",
       "type": "state_bill",
@@ -97087,7 +97363,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/SB3/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102080,7 +102356,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/SB4/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102107,7 +102383,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/SB10/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102133,7 +102409,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/SB8/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102159,7 +102435,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB44/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102184,7 +102460,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB45/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102208,8 +102484,8 @@
       "action": "Filed for introduction",
       "date": "2026-12-17",
       "published_at": "2026-12-17",
-      "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB46/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102234,7 +102510,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HJR13/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102259,7 +102535,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB43/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102285,7 +102561,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB29/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102311,7 +102587,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SJR12/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -104967,8 +105243,8 @@
       "action": "Referred to Committee on Judiciary",
       "date": "2026-12-17",
       "published_at": "2026-12-17",
-      "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-19T08:11:02Z",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sc/bills/2027-2028/H3715/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -108429,6 +108705,213 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-bc687bdd4175d327b9b329",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/73cbe628-1038-4e80-81f1-40139b9260a5",
+      "identifier": "H 3778",
+      "session": "2027-2028",
+      "title": "Medicaid",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3778/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-a61e3a19937659b79e2086",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/3fded144-e145-4f8c-a94b-4618f0b0bbf3",
+      "identifier": "H 3782",
+      "session": "2027-2028",
+      "title": "Medicaid Expansion",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3782/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-257d51ed2f0cfe1c4c5155",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/90620439-f7f9-42a6-85f1-e50cea839986",
+      "identifier": "H 3780",
+      "session": "2027-2028",
+      "title": "Maternal Health Equity and Access Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3780/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f901cc647296c0f8ff9b98",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/3814ba7a-0c8d-48b4-b063-585a0e631407",
+      "identifier": "H 3744",
+      "session": "2027-2028",
+      "title": "Rural Clean Water",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Agriculture, Natural Resources & Environmental Affairs",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3744/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6eb222630e2eb5b5ce5f84",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/2f25380b-db7b-4fa7-8958-309aa2649ca7",
+      "identifier": "H 3709",
+      "session": "2027-2028",
+      "title": "Medical License Reciprocity and Workforce Access Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3709/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-520cac01950518ef6d1555",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/28951dcd-b0de-40d8-9938-725b3d92ca2e",
+      "identifier": "H 3777",
+      "session": "2027-2028",
+      "title": "Medicaid Stability and Protection Act",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3777/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-72ab5719e72106f70f7cc8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/4f05ac61-b67f-42f9-a159-dd93056ac453",
+      "identifier": "H 3762",
+      "session": "2027-2028",
+      "title": "Medicaid",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3762/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-616390812a3d07af0c6a87",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/1d8f449b-3b82-4d68-92f1-de986410b2f4",
+      "identifier": "H 3742",
+      "session": "2027-2028",
+      "title": "Data Center Regulation",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3742/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-ad0da5f71b1baa9c177670",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/37523ca0-2009-4c3f-8e25-e4503c23b3e4",
+      "identifier": "H 3745",
+      "session": "2027-2028",
+      "title": "Direct Care Worker Wage and Workforce Protection Act",
+      "topic": "Affordability",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3745/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-d5718bc92e49ef0bd834b6",
       "source_id": "openstates",
       "type": "state_bill",
@@ -109429,7 +109912,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB10/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109457,7 +109940,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/HB1004/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109486,7 +109969,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/HB1001/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109514,7 +109997,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/HB1003/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109541,7 +110024,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2027/HB1002/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109566,7 +110049,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB42/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109592,7 +110075,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HJR12/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109618,7 +110101,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB28/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109643,7 +110126,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB27/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109668,7 +110151,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SJR11/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109694,7 +110177,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SJR7/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109720,7 +110203,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB18/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109745,7 +110228,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB17/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109770,7 +110253,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB41/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -109796,7 +110279,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB24/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -110205,8 +110688,8 @@
       "action": "Filed for introduction",
       "date": "2026-12-16",
       "published_at": "2026-12-16",
-      "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-18T08:31:39Z",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB26/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -114039,6 +114522,29 @@
       "updated_at": "2026-12-23",
       "retrieved_at": "2026-12-24T09:01:34Z",
       "source_url": "https://openstates.org/mo/bills/2027/SB595/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-eb93aa4a805c7c37a7047e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/20d60eac-d081-4c0e-bc94-eddbfad0cd9b",
+      "identifier": "H 3054",
+      "session": "2027-2028",
+      "title": "Medicaid",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Scrivener's error corrected",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3054/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -117964,6 +118470,29 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-31ca5da74cb7f11fbab837",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/fed1c645-31cf-4a61-a917-0c1a2025f116",
+      "identifier": "H 3661",
+      "session": "2027-2028",
+      "title": "Sheriff Elbert Pope memorial Highway",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "concurrent resolution"
+      ],
+      "action": "Referred to Committee on Invitations and Memorial Resolutions Com.",
+      "date": "2026-12-11",
+      "published_at": "2026-12-11",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3661/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-0878e41b15392cc505abc4",
       "source_id": "openstates",
       "type": "state_bill",
@@ -118081,8 +118610,8 @@
       "action": "Sponsor(s) Added.",
       "date": "2026-12-10",
       "published_at": "2026-12-10",
-      "updated_at": "2026-12-11",
-      "retrieved_at": "2026-12-11T23:46:37Z",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HJR11/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120883,6 +121412,604 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-90b8c77851e6c94ca882a1",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/5eef91bf-67fe-4f9e-b4ac-86c4c618cb7a",
+      "identifier": "H 3572",
+      "session": "2027-2028",
+      "title": "South Carolina Medicaid Protection and Stabilization Act",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3572/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f6057be8f7060dccf0802f",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/6b43867b-9b14-4565-8244-0f1d60a1ca76",
+      "identifier": "H 3657",
+      "session": "2027-2028",
+      "title": "Joint Cyberforce Task Force",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3657/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-a9f8ab368bfc1e2eab3211",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/cb7c95ab-a421-4e7b-82cc-b81e7a35cf49",
+      "identifier": "H 3580",
+      "session": "2027-2028",
+      "title": "Workers Compensation",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3580/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-48d80da3702e8500c97348",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/6f2b07f9-b8ed-4b57-938d-cd82fa0f0368",
+      "identifier": "H 3288",
+      "session": "2027-2028",
+      "title": "Income tax deduction",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3288/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f27d7a90d3b36a174be662",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/37540fe7-19f0-4502-a1db-c520174ef87d",
+      "identifier": "H 3214",
+      "session": "2027-2028",
+      "title": "Absentee Voter Protection and Ballot Integrity Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3214/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-a76f6a1ccd5d7d2474a201",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/9e6ec920-bb71-4d0c-b184-3053e9525b8a",
+      "identifier": "H 3445",
+      "session": "2027-2028",
+      "title": "Veterans Oral Health Access",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3445/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-250ef6f7814968af83fcb5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/73415f91-e959-4efe-b2c1-f62a5b875564",
+      "identifier": "H 3650",
+      "session": "2027-2028",
+      "title": "Meetings of public bodies",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3650/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-a8383970d0df8e60af1b44",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/96e59538-11cf-4930-9b0e-fc9a888549c1",
+      "identifier": "H 3676",
+      "session": "2027-2028",
+      "title": "Sheriff Bruce Bryant Highway",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "concurrent resolution"
+      ],
+      "action": "Referred to Committee on Invitations and Memorial Resolutions Com.",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3676/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-64780034430ef949a6e50c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/0fc387f7-df70-43f0-97d0-96c5b53ebaff",
+      "identifier": "H 3362",
+      "session": "2027-2028",
+      "title": "Gullah Geechee Special License Plate",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Education and Public Works",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3362/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-677967753ae783b8e86c41",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/2fd53748-1c4c-476e-945c-24eb678148ad",
+      "identifier": "H 3080",
+      "session": "2027-2028",
+      "title": "Poll workers, in-kind donations",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3080/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-03ebe0ba356f0e7d943e90",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/fd6d0028-8ee2-48e3-9892-0f6721fbdbfe",
+      "identifier": "H 3525",
+      "session": "2027-2028",
+      "title": "Automated License Plate Reader Accountability and Privacy Protection Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3525/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b2dcea226f46ab36059e65",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/82e5486a-9797-417a-9c9e-dbaf8b826d9d",
+      "identifier": "H 3255",
+      "session": "2027-2028",
+      "title": "Data Center Accountability, Ratepayer Protection, and Environmental Preservation",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3255/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e4a6d09cebbfa4b2231f0d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/8a7744e9-5005-4f77-84f2-dc6cfb91b428",
+      "identifier": "H 3432",
+      "session": "2027-2028",
+      "title": "Family Child Tax Credit",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3432/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-14dce7c23c9f736cfed331",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/1103e780-bb99-4bb8-a6c5-0ba369fc6312",
+      "identifier": "H 3264",
+      "session": "2027-2028",
+      "title": "Sales Tax Holiday",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3264/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-af75e8761adf3e3478b9a8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/f79a08b9-12c3-4004-b63f-696c8827c682",
+      "identifier": "H 3167",
+      "session": "2027-2028",
+      "title": "Automobile insurance",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3167/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-5fd0bb82123e17ef55c9fa",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/5353e7c4-adef-4232-b3b8-02deef61d57c",
+      "identifier": "H 3608",
+      "session": "2027-2028",
+      "title": "AI Accountability Program",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3608/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-c9791296179c860a832b41",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/0218c162-76e2-406f-b4c0-05c35bd56d55",
+      "identifier": "H 3431",
+      "session": "2027-2028",
+      "title": "Property Tax Exemption",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3431/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-7d8297c6d02a99bb87345c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/27552fc8-67c2-48af-8ffd-b1e9e1644c4c",
+      "identifier": "H 3300",
+      "session": "2027-2028",
+      "title": "Mandatory cursive writing instruction in public schools",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Education and Public Works",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3300/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8559b9521cefed05a47bf8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/2b2218fa-a31a-43f6-bbe2-2e27e4e384e6",
+      "identifier": "H 3273",
+      "session": "2027-2028",
+      "title": "Community Development Tax Credit",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3273/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-61a20f8ad12a2aad1dc61f",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/e198be66-290d-4aca-80c5-d6195fadd798",
+      "identifier": "H 3184",
+      "session": "2027-2028",
+      "title": "Rural Innovation and Community Investment Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3184/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-67567b8112d3589b11e2d6",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/502e5f23-cdc1-45ea-9faf-ee7941d98178",
+      "identifier": "H 3549",
+      "session": "2027-2028",
+      "title": "Department of Social Services",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Judiciary",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3549/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4782776f347190434a6535",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/863ffff1-9f51-4f29-86c9-5380f51b3805",
+      "identifier": "H 3574",
+      "session": "2027-2028",
+      "title": "Substance Use Disorders",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3574/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6ef917bf9a40595af17253",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/93fb9d5c-dc7d-47ee-8a86-6cb1b4f8bfcc",
+      "identifier": "H 3271",
+      "session": "2027-2028",
+      "title": "Microenterprise Development Funding Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3271/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-012b3605b15dbd41544d0c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/098a7b05-8125-400a-9043-8fb0da5dd9df",
+      "identifier": "H 3540",
+      "session": "2027-2028",
+      "title": "Prescription Drugs",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3540/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-24745ae05cab5fb02257d5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/b068ab37-e37c-4c14-a064-aca37fd13482",
+      "identifier": "H 3193",
+      "session": "2027-2028",
+      "title": "South Carolina Small Business Growth, Investment, and Workforce Retention Act",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Ways and Means",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3193/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-ff88dbc5b6bf72d8078af5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/d9b1efe9-8526-4237-a3ae-426e52ba0161",
+      "identifier": "H 3026",
+      "session": "2027-2028",
+      "title": "Cremation permit fees",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Referred to Committee on Labor, Commerce and Industry",
+      "date": "2026-12-10",
+      "published_at": "2026-12-10",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:14Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3026/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-cb006dac9759aebb915ae9",
       "source_id": "openstates",
       "type": "state_bill",
@@ -121778,7 +122905,7 @@
       "date": "2026-12-09",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB37/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -121803,7 +122930,7 @@
       "date": "2026-12-09",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB36/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -124823,6 +125950,52 @@
       "updated_at": "2026-12-22",
       "retrieved_at": "2026-12-22T06:53:00Z",
       "source_url": "https://openstates.org/nv/bills/84/BDR19-762/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-9d1f9ad4427a65186bb5f7",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/790e08d2-6d86-45e2-a92e-8fc7329bd0fd",
+      "identifier": "H 3001",
+      "session": "2027-2028",
+      "title": "House Rules",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "resolution"
+      ],
+      "action": "Introduced and adopted",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3001/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-04860bbcfb861d224d3731",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "external_id": "ocd-bill/3e6897d4-f83c-40bb-8016-04e45e8fc394",
+      "identifier": "H 3000",
+      "session": "2027-2028",
+      "title": "House Seat Assignments",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "resolution"
+      ],
+      "action": "Introduced and adopted",
+      "date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "updated_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T17:22:13Z",
+      "source_url": "https://openstates.org/sc/bills/2027-2028/H3000/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -131375,7 +132548,7 @@
       "date": "2026-12-02",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-03",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SR3374/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -133457,7 +134630,7 @@
       "date": "2026-12-01",
       "published_at": "2026-12-01",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HR8640/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -133480,7 +134653,7 @@
       "date": "2026-12-01",
       "published_at": "2026-12-01",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HR8641/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -133503,7 +134676,7 @@
       "date": "2026-12-01",
       "published_at": "2026-12-01",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB7183/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -133526,7 +134699,7 @@
       "date": "2026-12-01",
       "published_at": "2026-12-01",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HR8639/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -133549,7 +134722,7 @@
       "date": "2026-12-01",
       "published_at": "2026-12-01",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SR3373/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -133572,7 +134745,7 @@
       "date": "2026-12-01",
       "published_at": "2026-12-01",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB2260/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -143126,7 +144299,7 @@
       "date": "2026-11-19",
       "published_at": "2026-11-19",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB16/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -156645,7 +157818,7 @@
       "date": "2026-11-12",
       "published_at": "2026-11-12",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/SB6/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -175351,7 +176524,7 @@
       "date": "2026-11-04",
       "published_at": "2026-11-04",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-22T15:59:24Z",
+      "retrieved_at": "2026-12-24T17:22:15Z",
       "source_url": "https://openstates.org/tn/bills/115/HB3/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235461,7 +236634,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3357/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235484,7 +236657,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8586/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235507,7 +236680,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8580/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235530,7 +236703,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3265/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235553,7 +236726,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8488/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235576,7 +236749,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8620/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235599,7 +236772,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8558/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235622,7 +236795,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8622/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235645,7 +236818,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3315/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235668,7 +236841,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3228/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235691,7 +236864,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8627/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235714,7 +236887,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8437/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235737,7 +236910,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:00Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3242/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235760,7 +236933,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB7866/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235783,7 +236956,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3359/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235806,7 +236979,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8621/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235829,7 +237002,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8483/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235852,7 +237025,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8625/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235875,7 +237048,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3166/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235898,7 +237071,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3355/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235921,7 +237094,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3337/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235944,7 +237117,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8525/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235967,7 +237140,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB7989/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -235990,7 +237163,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3314/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236013,7 +237186,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3356/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236036,7 +237209,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3047/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236059,7 +237232,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3335/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236082,7 +237255,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8623/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236105,7 +237278,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SR3353/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236128,7 +237301,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8624/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236151,7 +237324,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/HB8506/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -236174,7 +237347,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-06-26",
-      "retrieved_at": "2026-12-19T08:11:01Z",
+      "retrieved_at": "2026-12-24T17:22:12Z",
       "source_url": "https://openstates.org/ri/bills/2026/SB3354/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -247410,6 +248583,29 @@
       "updated_at": "2026-12-22",
       "retrieved_at": "2026-12-22T21:35:41Z",
       "source_url": "https://openstates.org/ak/bills/34/SB192/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-bc4691321bc5c8820d4eff",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "RI",
+      "jurisdiction": "Rhode Island",
+      "external_id": "ocd-bill/5ad1add7-f803-45b4-83ed-6fc229607a55",
+      "identifier": "SB 2128",
+      "session": "2026",
+      "title": "AN ACT RELATING TO COURTS AND CIVIL PROCEDURE -- COURTS -- JUDICIAL SELECTION",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "06/04/2026 Referred to House Judiciary",
+      "date": "2026-06-04",
+      "published_at": "2026-06-04",
+      "updated_at": "2026-12-22",
+      "retrieved_at": "2026-12-24T17:22:12Z",
+      "source_url": "https://openstates.org/ri/bills/2026/SB2128/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -286877,7 +288073,7 @@
       "date": "2026-03-30",
       "published_at": "2026-03-30",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB131/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -287798,7 +288994,7 @@
       "date": "2026-03-30",
       "published_at": "2026-03-30",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB90/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -287826,7 +289022,7 @@
       "date": "2026-03-30",
       "published_at": "2026-03-30",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB219/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -310862,7 +312058,7 @@
       "date": "2026-03-04",
       "published_at": "2026-03-04",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB220/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -312871,7 +314067,7 @@
       "date": "2026-03-02",
       "published_at": "2026-03-02",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:17Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1261/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -312905,7 +314101,7 @@
       "date": "2026-03-02",
       "published_at": "2026-03-02",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1275/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -317348,7 +318544,7 @@
       "date": "2026-02-23",
       "published_at": "2026-02-23",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB210/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -317377,7 +318573,7 @@
       "date": "2026-02-23",
       "published_at": "2026-02-23",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1080/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -317586,7 +318782,7 @@
       "date": "2026-02-20",
       "published_at": "2026-02-20",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB126/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -319441,7 +320637,7 @@
       "date": "2026-02-17",
       "published_at": "2026-02-17",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB187/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -319469,7 +320665,7 @@
       "date": "2026-02-17",
       "published_at": "2026-02-17",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1171/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -322313,7 +323509,7 @@
       "date": "2026-02-11",
       "published_at": "2026-02-11",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB2/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -324895,7 +326091,7 @@
       "date": "2026-02-04",
       "published_at": "2026-02-04",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1125/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -324923,7 +326119,7 @@
       "date": "2026-02-04",
       "published_at": "2026-02-04",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/SB85/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -328861,7 +330057,7 @@
       "date": "2026-01-28",
       "published_at": "2026-01-28",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1057/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -329666,7 +330862,7 @@
       "date": "2026-01-27",
       "published_at": "2026-01-27",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1087/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -329978,7 +331174,7 @@
       "date": "2026-01-26",
       "published_at": "2026-01-26",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1008/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330333,7 +331529,7 @@
       "date": "2026-01-23",
       "published_at": "2026-01-23",
       "updated_at": "2026-11-11",
-      "retrieved_at": "2026-12-22T15:59:18Z",
+      "retrieved_at": "2026-12-24T17:22:14Z",
       "source_url": "https://openstates.org/sd/bills/2026/HB1090/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377975,9 +379171,9 @@
       "id": "pollresults",
       "name": "PollResults.org structured poll feed",
       "status": "operational",
-      "last_success": "2026-12-24T09:01:30Z",
+      "last_success": "2026-12-24T17:22:11Z",
       "url": "https://pollresults.org/",
-      "last_attempt": "2026-12-24T09:01:30Z",
+      "last_attempt": "2026-12-24T17:22:11Z",
       "last_error": null
     },
     {
@@ -377986,7 +379182,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-12-18T01:34:50Z",
       "url": "https://votehub.com/polls/api/",
-      "last_attempt": "2026-12-24T09:01:27Z",
+      "last_attempt": "2026-12-24T17:22:07Z",
       "last_error": "HTTP Error 410: Gone"
     },
     {
@@ -378004,7 +379200,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:38Z",
       "url": "https://api.open.fec.gov/developers/",
-      "last_attempt": "2026-12-24T09:01:30Z",
+      "last_attempt": "2026-12-24T17:22:11Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
@@ -378013,16 +379209,16 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:40Z",
       "url": "https://api.congress.gov/",
-      "last_attempt": "2026-12-24T09:01:30Z",
+      "last_attempt": "2026-12-24T17:22:11Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "openstates",
       "name": "OpenStates state-legislation API",
       "status": "operational",
-      "last_success": "2026-12-24T09:01:35Z",
+      "last_success": "2026-12-24T17:22:15Z",
       "url": "https://docs.openstates.org/api-v3/",
-      "last_attempt": "2026-12-24T09:01:35Z",
+      "last_attempt": "2026-12-24T17:22:15Z",
       "last_error": null
     },
     {
@@ -378049,454 +379245,6 @@
   ],
   "feed_freshness": "recent-success",
   "harvest": [
-    {
-      "id": "openstates-bfe8305f4e92044e046432",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-8d51831b583f05d3c16783",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-303920784955f7be593606",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-77297d0b893e0093b60d17",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-56af90920b2c1f65ddd92e",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-cc25879daf281acf0a9f65",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-a673ba3c9c47bfde58d995",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-41794c226d721e1096daf3",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-8ebe24cf0a0412f915c5c7",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-3266b7122b4bb4787e4ce5",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-98659be392fd93b81ee8a6",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-cc651e3e8bdbee9578b542",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-b31dc807b057936f787afc",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-2daa6bef71a272c15f1cfd",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-69defe767aba1fbc52d2f3",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-9fe69c1cbd3f8a49cc380b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-6ecb2434fa9e5cad8a3870",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-01edcf4e96aa1bcb3c8bb7",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-a307ea737010aa2622c0d5",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-08a9cf5ae47e2eb79e8070",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-ab0d987283b4e3b35651a6",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-a5d72925455cdbf2aa1324",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-d727bcc1f7388cc43505bc",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-8d811b825bb9b9d94da24b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-0e441326751662f98aef26",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-efce9cbcce037dcd7f24dd",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-883d0bb0900c91f170b633",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-92011cf1a26fe5f01c0a67",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-0331a78ee44b04d1270f7f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-47502e22fca883b9d2da8c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-a91cea376238332ee6b34d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-0e2dd5f6e80cc00b69b48a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-426ef25c2ed6cb590cf386",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-ee57804a31dd11372915dc",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-95aab2a31fb7fabd952d0f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-16c7dc05cd34d430657c94",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-6f3ff196acdf1af0069171",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-9969933ff577c112a02f39",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-89325ce3015ec9e4634716",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-8180d8ffe0c468d39689cd",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-046c6049cc68accc4826eb",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-773e844940df0d4da0ebe9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-b514c04ee5dd0f0b650caa",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-2246d0fd680b6623965d34",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-1e682140aedf4d310b3b7e",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-e73346544550b14eeddde3",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-df9bc9842d2b5bbbf6b1fa",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-2e6dc4aff547c7e753f52c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-a0c1f8a21425405b5eec34",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-c95751f8c7d135338f555c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-d2baaf94e6cb72049a6b19",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-3f1cd68907e4deef54cdc7",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-4f001942a5d4514af200ff",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-e993e9d44093426beb4bfe",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-aa7076f4922e1cff2856ed",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-3883c98211abc10ca3af98",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-9d792d570b3c112593c441",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-47820e6a175ef1655077ba",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-75da14c9aaebee91ebf57a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-9598e8a1651a104ab835f8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-f3f117d59a66fb9f63a5d4",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-c128fca45811cefe06802f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-9e9571fbff351e6baea521",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
-    {
-      "id": "openstates-bafbd917698b297540937b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-23T11:40:45Z"
-    },
     {
       "id": "openstates-fb542dce2c93990fae4d53",
       "kind": "legislation",
@@ -379798,6 +380546,454 @@
       "source_id": "openstates",
       "change": "revised",
       "collected_at": "2026-12-24T09:01:35Z"
+    },
+    {
+      "id": "openstates-bc4691321bc5c8820d4eff",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-90b8c77851e6c94ca882a1",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-9d1f9ad4427a65186bb5f7",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-f6057be8f7060dccf0802f",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-04860bbcfb861d224d3731",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-bc687bdd4175d327b9b329",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-a9f8ab368bfc1e2eab3211",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-a61e3a19937659b79e2086",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-48d80da3702e8500c97348",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-f27d7a90d3b36a174be662",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-a76f6a1ccd5d7d2474a201",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-250ef6f7814968af83fcb5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-a8383970d0df8e60af1b44",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-257d51ed2f0cfe1c4c5155",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-64780034430ef949a6e50c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-677967753ae783b8e86c41",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-f901cc647296c0f8ff9b98",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-eb93aa4a805c7c37a7047e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-6eb222630e2eb5b5ce5f84",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-03ebe0ba356f0e7d943e90",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-b2dcea226f46ab36059e65",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-e4a6d09cebbfa4b2231f0d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-520cac01950518ef6d1555",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-14dce7c23c9f736cfed331",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-72ab5719e72106f70f7cc8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-af75e8761adf3e3478b9a8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-5fd0bb82123e17ef55c9fa",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-c9791296179c860a832b41",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-616390812a3d07af0c6a87",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-7d8297c6d02a99bb87345c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-31ca5da74cb7f11fbab837",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-8559b9521cefed05a47bf8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-61a20f8ad12a2aad1dc61f",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-67567b8112d3589b11e2d6",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-4782776f347190434a6535",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-6ef917bf9a40595af17253",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-012b3605b15dbd41544d0c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-24745ae05cab5fb02257d5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-ad0da5f71b1baa9c177670",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-bad31559372d9afbfd6d7e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-ff88dbc5b6bf72d8078af5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-c49f3b7040621639ad105e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-2166c1c4299cf0694a0c28",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-2a81ca2459c38269885c60",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-e48e758ca2156ae516cb2e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-114aa20b5d39f3b9ad2560",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-75d518df63bd8557abb32a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-8c08b2f17cc1ec7eb6fb26",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-1186e83df652a595be87a9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-8b3cf7e56feb2ec704944a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-bddae71e5711c49d5b16cf",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-4cf43cb50361b0f90b8b51",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-da1fcffd92ef8a1050b786",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-7cc9af56c8236a8b20ac46",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-b701c90c34c810ea19a92a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-f45229ecf268c8e993dc83",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-3f5cb1d759a1f8cd5fdb70",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-0ad0dd48d7eb18bb7d09eb",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-056717adf1598ebc13488b",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-0e043bc53c7372890616a9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-a38fb1f8c647cad02cd441",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-27cb52a3034d22b437f660",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-6ee41fc1bc8e9177d14ef9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
+    },
+    {
+      "id": "openstates-de9c41e81b7d7a87ce04ec",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-24T17:22:15Z"
     }
   ]
 }
