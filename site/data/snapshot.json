@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:46:03Z",
+  "generated_at": "2026-12-26T22:09:18Z",
   "live_collection_verified": true,
   "data_note": "Every record is published, date-labeled and source-linked. Public API integrations are enabled only after a successful runtime ingestion; gaps are not imputed.",
   "polls": [
@@ -90639,7 +90639,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5153/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90662,7 +90662,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5156/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90685,7 +90685,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5155/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90708,7 +90708,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5154/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90731,7 +90731,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5157/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90754,7 +90754,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1157/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90777,7 +90777,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1151/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90800,7 +90800,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1158/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90823,7 +90823,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1156/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90846,7 +90846,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1154/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90869,7 +90869,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1150/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90892,7 +90892,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1152/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90915,7 +90915,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1155/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -90938,7 +90938,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1153/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92545,7 +92545,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1140/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92568,7 +92568,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1137/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92591,7 +92591,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5151/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92614,7 +92614,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5152/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -98061,7 +98061,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1118/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -98130,7 +98130,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1126/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -98268,7 +98268,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1122/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103929,7 +103929,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1111/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -104119,7 +104119,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1112/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -112754,7 +112754,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1105/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -112777,7 +112777,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1107/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -113223,7 +113223,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1093/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -113269,7 +113269,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1092/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -113453,7 +113453,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1097/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120770,7 +120770,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1068/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120793,7 +120793,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1077/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120816,7 +120816,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1076/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120839,7 +120839,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1057/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -122356,7 +122356,7 @@
       "date": "2026-12-11",
       "published_at": "2026-12-11",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1046/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -122448,7 +122448,7 @@
       "date": "2026-12-11",
       "published_at": "2026-12-11",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1054/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -124677,7 +124677,7 @@
       "date": "2026-12-10",
       "published_at": "2026-12-10",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1039/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -124700,7 +124700,7 @@
       "date": "2026-12-10",
       "published_at": "2026-12-10",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1038/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -125988,7 +125988,7 @@
       "date": "2026-12-10",
       "published_at": "2026-12-10",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1037/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -127963,7 +127963,7 @@
       "date": "2026-12-09",
       "published_at": "2026-12-09",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1034/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -130002,7 +130002,7 @@
       "date": "2026-12-08",
       "published_at": "2026-12-08",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:14Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HJR4201/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -132670,7 +132670,7 @@
       "date": "2026-12-07",
       "published_at": "2026-12-07",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1004/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -226946,7 +226946,7 @@
       "date": "2026-08-13",
       "published_at": "2026-08-13",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4354/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -227263,7 +227263,7 @@
       "date": "2026-08-13",
       "published_at": "2026-08-13",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4452/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -238603,7 +238603,7 @@
       "date": "2026-07-01",
       "published_at": "2026-07-01",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2080/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239053,7 +239053,7 @@
       "date": "2026-07-01",
       "published_at": "2026-07-01",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2069/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239076,7 +239076,7 @@
       "date": "2026-07-01",
       "published_at": "2026-07-01",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2073/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239099,7 +239099,7 @@
       "date": "2026-07-01",
       "published_at": "2026-07-01",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2064/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239122,7 +239122,7 @@
       "date": "2026-07-01",
       "published_at": "2026-07-01",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2061/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239563,7 +239563,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2131/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239935,7 +239935,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2182/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239958,7 +239958,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2077/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -239981,7 +239981,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2105/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240004,7 +240004,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2203/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240027,7 +240027,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2081/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240050,7 +240050,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2180/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240073,7 +240073,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2138/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240096,7 +240096,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2143/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240119,7 +240119,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2098/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240142,7 +240142,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2162/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240165,7 +240165,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2140/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240188,7 +240188,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2062/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240211,7 +240211,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2050/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240234,7 +240234,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2068/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240257,7 +240257,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2188/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240280,7 +240280,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2115/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240303,7 +240303,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2112/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240326,7 +240326,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2178/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240349,7 +240349,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2177/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240372,7 +240372,7 @@
       "date": "2026-06-30",
       "published_at": "2026-06-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2071/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240546,7 +240546,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4437/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240572,7 +240572,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4415/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240598,7 +240598,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB5168/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240623,7 +240623,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4215/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240815,7 +240815,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2096/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -241919,7 +241919,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4575/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -242465,7 +242465,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB200/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -242490,7 +242490,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB197/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -242515,7 +242515,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB878/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -242540,7 +242540,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB194/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -244318,7 +244318,7 @@
       "date": "2026-06-24",
       "published_at": "2026-06-24",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB781/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -244343,7 +244343,7 @@
       "date": "2026-06-24",
       "published_at": "2026-06-24",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB1033/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245492,7 +245492,7 @@
       "date": "2026-06-23",
       "published_at": "2026-06-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2022/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245538,7 +245538,7 @@
       "date": "2026-06-23",
       "published_at": "2026-06-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2038/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245701,7 +245701,7 @@
       "date": "2026-06-23",
       "published_at": "2026-06-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2029/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245724,7 +245724,7 @@
       "date": "2026-06-23",
       "published_at": "2026-06-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2041/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -257847,7 +257847,7 @@
       "date": "2026-05-27",
       "published_at": "2026-05-27",
       "updated_at": "2026-12-11",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H772/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -263607,7 +263607,7 @@
       "date": "2026-05-15",
       "published_at": "2026-05-15",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S218/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265892,7 +265892,7 @@
       "date": "2026-05-12",
       "published_at": "2026-05-12",
       "updated_at": "2026-12-11",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H410/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -271039,7 +271039,7 @@
       "date": "2026-05-01",
       "published_at": "2026-05-01",
       "updated_at": "2026-11-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR271/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272238,7 +272238,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2030/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272261,7 +272261,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2053/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272284,7 +272284,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2018/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272307,7 +272307,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2038/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272330,7 +272330,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2022/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272353,7 +272353,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2054/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272376,7 +272376,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/HR2008/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -275155,7 +275155,7 @@
       "date": "2026-04-28",
       "published_at": "2026-04-28",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S183/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -275435,7 +275435,7 @@
       "date": "2026-04-27",
       "published_at": "2026-04-27",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2008/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -275458,7 +275458,7 @@
       "date": "2026-04-27",
       "published_at": "2026-04-27",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-25T21:24:13Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/va/bills/2026S1/SR2010/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -277372,7 +277372,7 @@
       "date": "2026-04-17",
       "published_at": "2026-04-17",
       "updated_at": "2026-11-29",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/JRS49/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -277395,7 +277395,7 @@
       "date": "2026-04-17",
       "published_at": "2026-04-17",
       "updated_at": "2026-11-12",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR255/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -289174,7 +289174,7 @@
       "date": "2026-04-03",
       "published_at": "2026-04-03",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR237/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307550,7 +307550,7 @@
       "date": "2026-03-14",
       "published_at": "2026-03-14",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR68/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307573,7 +307573,7 @@
       "date": "2026-03-14",
       "published_at": "2026-03-14",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR67/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318009,7 +318009,7 @@
       "date": "2026-03-03",
       "published_at": "2026-03-03",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR55/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318632,7 +318632,7 @@
       "date": "2026-03-02",
       "published_at": "2026-03-02",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HR20/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318724,7 +318724,7 @@
       "date": "2026-02-27",
       "published_at": "2026-02-27",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR178/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -322266,7 +322266,7 @@
       "date": "2026-02-24",
       "published_at": "2026-02-24",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR48/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -323360,7 +323360,7 @@
       "date": "2026-02-20",
       "published_at": "2026-02-20",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB1018/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -325790,7 +325790,7 @@
       "date": "2026-02-16",
       "published_at": "2026-02-16",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HR14/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -325813,7 +325813,7 @@
       "date": "2026-02-16",
       "published_at": "2026-02-16",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR42/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -328060,7 +328060,7 @@
       "date": "2026-02-11",
       "published_at": "2026-02-11",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR33/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -328852,7 +328852,7 @@
       "date": "2026-02-10",
       "published_at": "2026-02-10",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB904/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -329707,7 +329707,7 @@
       "date": "2026-02-06",
       "published_at": "2026-02-06",
       "updated_at": "2026-11-21",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/JRS39/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -329732,7 +329732,7 @@
       "date": "2026-02-06",
       "published_at": "2026-02-06",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB790/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330282,7 +330282,7 @@
       "date": "2026-02-05",
       "published_at": "2026-02-05",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/HR9/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330722,7 +330722,7 @@
       "date": "2026-02-04",
       "published_at": "2026-02-04",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR26/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330745,7 +330745,7 @@
       "date": "2026-02-04",
       "published_at": "2026-02-04",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR27/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -331837,7 +331837,7 @@
       "date": "2026-02-03",
       "published_at": "2026-02-03",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB727/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333061,7 +333061,7 @@
       "date": "2026-02-02",
       "published_at": "2026-02-02",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR24/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333755,7 +333755,7 @@
       "date": "2026-01-30",
       "published_at": "2026-01-30",
       "updated_at": "2026-12-10",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR184/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333780,7 +333780,7 @@
       "date": "2026-01-30",
       "published_at": "2026-01-30",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB682/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334136,7 +334136,7 @@
       "date": "2026-01-29",
       "published_at": "2026-01-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HR12/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334281,7 +334281,7 @@
       "date": "2026-01-29",
       "published_at": "2026-01-29",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H815/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334306,7 +334306,7 @@
       "date": "2026-01-29",
       "published_at": "2026-01-29",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB665/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334331,7 +334331,7 @@
       "date": "2026-01-29",
       "published_at": "2026-01-29",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB661/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334774,7 +334774,7 @@
       "date": "2026-01-28",
       "published_at": "2026-01-28",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR19/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -335516,7 +335516,7 @@
       "date": "2026-01-27",
       "published_at": "2026-01-27",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB631/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -335983,7 +335983,7 @@
       "date": "2026-01-23",
       "published_at": "2026-01-23",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H760/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336055,7 +336055,7 @@
       "date": "2026-01-23",
       "published_at": "2026-01-23",
       "updated_at": "2026-11-21",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/JRS34/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336078,7 +336078,7 @@
       "date": "2026-01-23",
       "published_at": "2026-01-23",
       "updated_at": "2026-12-11",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H770/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336464,7 +336464,7 @@
       "date": "2026-01-22",
       "published_at": "2026-01-22",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR9/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -337742,7 +337742,7 @@
       "date": "2026-01-16",
       "published_at": "2026-01-16",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB452/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -337765,7 +337765,7 @@
       "date": "2026-01-15",
       "published_at": "2026-01-15",
       "updated_at": "2026-11-19",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H693/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -338233,7 +338233,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-11-12",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S249/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -338256,7 +338256,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-11-08",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H662/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -338992,7 +338992,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR2/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -339017,7 +339017,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:58Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB68/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -339043,7 +339043,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB165/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -339068,7 +339068,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-23T19:10:59Z",
+      "retrieved_at": "2026-12-26T22:09:18Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB32/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -343837,7 +343837,7 @@
       "date": "2026-01-06",
       "published_at": "2026-01-06",
       "updated_at": "2026-11-22",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H543/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -343860,7 +343860,7 @@
       "date": "2026-01-06",
       "published_at": "2026-01-06",
       "updated_at": "2026-11-15",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H575/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -343908,7 +343908,7 @@
       "date": "2026-01-06",
       "published_at": "2026-01-06",
       "updated_at": "2026-12-09",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S188/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -343931,7 +343931,7 @@
       "date": "2026-01-06",
       "published_at": "2026-01-06",
       "updated_at": "2026-12-04",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H230/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -362478,7 +362478,7 @@
       "date": "2025-05-23",
       "published_at": "2025-05-23",
       "updated_at": "2026-11-09",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S56/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -363805,7 +363805,7 @@
       "date": "2025-05-16",
       "published_at": "2025-05-16",
       "updated_at": "2026-12-10",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR144/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -369957,7 +369957,7 @@
       "date": "2025-04-08",
       "published_at": "2025-04-08",
       "updated_at": "2026-11-19",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR53/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -370985,7 +370985,7 @@
       "date": "2025-04-02",
       "published_at": "2025-04-02",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR68/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -374593,7 +374593,7 @@
       "date": "2025-03-11",
       "published_at": "2025-03-11",
       "updated_at": "2026-12-05",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H457/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -374616,7 +374616,7 @@
       "date": "2025-03-11",
       "published_at": "2025-03-11",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S105/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -376087,7 +376087,7 @@
       "date": "2025-02-28",
       "published_at": "2025-02-28",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S101/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -376737,7 +376737,7 @@
       "date": "2025-02-25",
       "published_at": "2025-02-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR26/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377077,7 +377077,7 @@
       "date": "2025-02-21",
       "published_at": "2025-02-21",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H306/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377598,7 +377598,7 @@
       "date": "2025-02-19",
       "published_at": "2025-02-19",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/HCR21/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377621,7 +377621,7 @@
       "date": "2025-02-18",
       "published_at": "2025-02-18",
       "updated_at": "2026-11-08",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H251/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377811,7 +377811,7 @@
       "date": "2025-02-18",
       "published_at": "2025-02-18",
       "updated_at": "2026-12-04",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H228/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -378890,7 +378890,7 @@
       "date": "2025-02-07",
       "published_at": "2025-02-07",
       "updated_at": "2026-12-05",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H170/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -379150,7 +379150,7 @@
       "date": "2025-02-05",
       "published_at": "2025-02-05",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S48/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -379173,7 +379173,7 @@
       "date": "2025-02-05",
       "published_at": "2025-02-05",
       "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/S49/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -380702,7 +380702,7 @@
       "date": "2025-01-17",
       "published_at": "2025-01-17",
       "updated_at": "2026-11-29",
-      "retrieved_at": "2026-12-25T21:24:12Z",
+      "retrieved_at": "2026-12-26T22:09:17Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H42/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -381197,7 +381197,7 @@
       "date": "2025-01-09",
       "published_at": "2025-01-09",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-25T21:24:11Z",
+      "retrieved_at": "2026-12-26T22:09:16Z",
       "source_url": "https://openstates.org/vt/bills/2025-2026/H4/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -383700,9 +383700,9 @@
       "id": "pollresults",
       "name": "PollResults.org structured poll feed",
       "status": "operational",
-      "last_success": "2026-12-26T17:45:58Z",
+      "last_success": "2026-12-26T22:09:16Z",
       "url": "https://pollresults.org/",
-      "last_attempt": "2026-12-26T17:45:58Z",
+      "last_attempt": "2026-12-26T22:09:16Z",
       "last_error": null
     },
     {
@@ -383711,7 +383711,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-12-18T01:34:50Z",
       "url": "https://votehub.com/polls/api/",
-      "last_attempt": "2026-12-26T17:45:55Z",
+      "last_attempt": "2026-12-26T22:09:13Z",
       "last_error": "HTTP Error 410: Gone"
     },
     {
@@ -383729,7 +383729,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:38Z",
       "url": "https://api.open.fec.gov/developers/",
-      "last_attempt": "2026-12-26T17:45:58Z",
+      "last_attempt": "2026-12-26T22:09:16Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
@@ -383738,16 +383738,16 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:40Z",
       "url": "https://api.congress.gov/",
-      "last_attempt": "2026-12-26T17:45:59Z",
+      "last_attempt": "2026-12-26T22:09:16Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "openstates",
       "name": "OpenStates state-legislation API",
       "status": "operational",
-      "last_success": "2026-12-26T17:46:03Z",
+      "last_success": "2026-12-26T22:09:18Z",
       "url": "https://docs.openstates.org/api-v3/",
-      "last_attempt": "2026-12-26T17:46:03Z",
+      "last_attempt": "2026-12-26T22:09:18Z",
       "last_error": null
     },
     {
