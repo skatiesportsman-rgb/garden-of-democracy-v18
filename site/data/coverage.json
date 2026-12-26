@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:08:55Z",
+  "generated_at": "2026-12-26T17:46:03Z",
   "states": [
     {
       "state": "AL",
@@ -320,7 +320,7 @@
       "state": "OK",
       "name": "Oklahoma",
       "poll_records": 0,
-      "state_legislative_records": 91,
+      "state_legislative_records": 129,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
