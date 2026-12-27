@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:02:43Z",
+  "generated_at": "2026-12-27T17:01:45Z",
   "states": [
     {
       "state": "AL",
@@ -266,7 +266,7 @@
       "state": "NJ",
       "name": "New Jersey",
       "poll_records": 0,
-      "state_legislative_records": 483,
+      "state_legislative_records": 488,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
