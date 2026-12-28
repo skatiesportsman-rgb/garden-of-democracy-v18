@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:03:57Z",
+  "generated_at": "2026-12-28T19:15:50Z",
   "states": [
     {
       "state": "AL",
@@ -302,7 +302,7 @@
       "state": "ND",
       "name": "North Dakota",
       "poll_records": 0,
-      "state_legislative_records": 40,
+      "state_legislative_records": 78,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"

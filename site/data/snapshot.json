@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:03:57Z",
+  "generated_at": "2026-12-28T19:15:50Z",
   "live_collection_verified": true,
   "data_note": "Every record is published, date-labeled and source-linked. Public API integrations are enabled only after a successful runtime ingestion; gaps are not imputed.",
   "polls": [
@@ -99348,7 +99348,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/A7633/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102299,7 +102299,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S1327/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102322,7 +102322,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S267/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102345,7 +102345,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S2264/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102368,7 +102368,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S228/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102391,7 +102391,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S7411/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102414,7 +102414,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9212/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102437,7 +102437,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9069/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102460,7 +102460,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9190/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102483,7 +102483,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/A10351/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102506,7 +102506,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/A8151/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102529,7 +102529,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S8122/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102552,7 +102552,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S4667/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102575,7 +102575,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S8938/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102598,7 +102598,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/A9570/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102621,7 +102621,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S8837/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102644,7 +102644,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/A9240/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102667,7 +102667,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9378/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102690,7 +102690,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9076/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102713,7 +102713,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9138/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102736,7 +102736,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S8746/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102759,7 +102759,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S2667/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102782,7 +102782,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9761/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102805,7 +102805,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9834/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102828,7 +102828,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9982/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102851,7 +102851,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S8945/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102874,7 +102874,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S5665/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102897,7 +102897,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9617/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102920,7 +102920,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S7316/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102943,7 +102943,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9855/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102966,7 +102966,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S10590/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -102989,7 +102989,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S6983/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103012,7 +103012,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9356/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103035,7 +103035,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9128/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103058,7 +103058,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S4584/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103081,7 +103081,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S4602/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103104,7 +103104,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S9276/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -103127,7 +103127,7 @@
       "date": "2026-12-19",
       "published_at": "2026-12-19",
       "updated_at": "2026-12-20",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S6365/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -105977,7 +105977,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB308/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -106002,7 +106002,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-18",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB69/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -106027,7 +106027,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-21",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SR1094/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -117399,7 +117399,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB507/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120093,7 +120093,7 @@
       "date": "2026-12-15",
       "published_at": "2026-12-15",
       "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB50/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120120,7 +120120,7 @@
       "date": "2026-12-15",
       "published_at": "2026-12-15",
       "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB301/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -120146,7 +120146,7 @@
       "date": "2026-12-15",
       "published_at": "2026-12-15",
       "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB198/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -123001,7 +123001,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-14",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB936/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -145387,7 +145387,7 @@
       "date": "2026-11-30",
       "published_at": "2026-11-30",
       "updated_at": "2026-12-10",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB177/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -151166,7 +151166,7 @@
       "date": "2026-11-18",
       "published_at": "2026-11-18",
       "updated_at": "2026-11-19",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB1249/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -151192,7 +151192,7 @@
       "date": "2026-11-18",
       "published_at": "2026-11-18",
       "updated_at": "2026-11-18",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HJR1247/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -151218,7 +151218,7 @@
       "date": "2026-11-18",
       "published_at": "2026-11-18",
       "updated_at": "2026-11-18",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HJR1248/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -151245,7 +151245,7 @@
       "date": "2026-11-18",
       "published_at": "2026-11-18",
       "updated_at": "2026-11-19",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB169/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -155996,7 +155996,7 @@
       "date": "2026-11-17",
       "published_at": "2026-11-17",
       "updated_at": "2026-11-17",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SR1093/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -231765,7 +231765,7 @@
       "date": "2026-08-06",
       "published_at": "2026-08-06",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB199/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -233009,7 +233009,7 @@
       "date": "2026-07-30",
       "published_at": "2026-07-30",
       "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB328/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -240274,7 +240274,7 @@
       "date": "2026-07-08",
       "published_at": "2026-07-08",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB1126/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -241190,7 +241190,7 @@
       "date": "2026-07-02",
       "published_at": "2026-07-02",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB1222/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -252408,7 +252408,7 @@
       "date": "2026-06-12",
       "published_at": "2026-06-12",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/S10655/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -263717,7 +263717,7 @@
       "date": "2026-05-20",
       "published_at": "2026-05-20",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB1082/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -273735,7 +273735,7 @@
       "date": "2026-05-04",
       "published_at": "2026-05-04",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB1158/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -273762,7 +273762,7 @@
       "date": "2026-05-04",
       "published_at": "2026-05-04",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB1149/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -276287,7 +276287,7 @@
       "date": "2026-04-29",
       "published_at": "2026-04-29",
       "updated_at": "2026-04-30",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HJR1/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -276985,7 +276985,7 @@
       "date": "2026-04-29",
       "published_at": "2026-04-29",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB880/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301007,7 +301007,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB20/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301033,7 +301033,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB152/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301059,7 +301059,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HM37/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301082,7 +301082,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB266/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301107,7 +301107,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB214/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301132,7 +301132,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB244/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301158,7 +301158,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB302/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301184,7 +301184,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB265/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301210,7 +301210,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB252/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301235,7 +301235,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB35/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301261,7 +301261,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB242/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301287,7 +301287,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SR1/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301310,7 +301310,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB367/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301336,7 +301336,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB312/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301362,7 +301362,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB127/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301388,7 +301388,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SM19/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301413,7 +301413,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB257/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301439,7 +301439,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB316/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301465,7 +301465,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SM8/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301490,7 +301490,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB279/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301515,7 +301515,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB92/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301541,7 +301541,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB294/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301567,7 +301567,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB221/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301593,7 +301593,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SJR4/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301619,7 +301619,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB181/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301645,7 +301645,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB198/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301670,7 +301670,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB71/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301695,7 +301695,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB47/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301721,7 +301721,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB13/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301744,7 +301744,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB277/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301770,7 +301770,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB210/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301797,7 +301797,7 @@
       "date": "2026-03-24",
       "published_at": "2026-03-24",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB327/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -314874,7 +314874,7 @@
       "date": "2026-03-10",
       "published_at": "2026-03-10",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB193/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -315613,7 +315613,7 @@
       "date": "2026-03-09",
       "published_at": "2026-03-09",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HM17/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318265,7 +318265,7 @@
       "date": "2026-03-06",
       "published_at": "2026-03-06",
       "updated_at": "2026-04-30",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HJR5/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318291,7 +318291,7 @@
       "date": "2026-03-06",
       "published_at": "2026-03-06",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HR1/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -319354,7 +319354,7 @@
       "date": "2026-03-05",
       "published_at": "2026-03-05",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB109/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -319380,7 +319380,7 @@
       "date": "2026-03-05",
       "published_at": "2026-03-05",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/SB41/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -331028,7 +331028,7 @@
       "date": "2026-02-14",
       "published_at": "2026-02-14",
       "updated_at": "2026-03-26",
-      "retrieved_at": "2026-12-27T17:01:43Z",
+      "retrieved_at": "2026-12-28T19:15:47Z",
       "source_url": "https://openstates.org/nm/bills/2026/HB164/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -349508,7 +349508,7 @@
       "date": "2026-01-07",
       "published_at": "2026-01-07",
       "updated_at": "2026-12-22",
-      "retrieved_at": "2026-12-27T17:01:44Z",
+      "retrieved_at": "2026-12-28T19:15:48Z",
       "source_url": "https://openstates.org/ny/bills/2025-2026/A9055/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -357049,7 +357049,7 @@
       "date": "2025-10-06",
       "published_at": "2025-10-06",
       "updated_at": "2026-11-30",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB926/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -365896,6 +365896,29 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-874a9f963d36f2933ccb7e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/aee1c574-3857-49eb-837d-a88da7c6d549",
+      "identifier": "HB 1279",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 57-60-02, 57-60-02.1, 57-60-02.2, 57-60-14, and 57-61-01 of the North Dakota Century Code, relating to a partial exemption from the coal conversion facilities tax and the imposition of a lignite research tax, allocation of the coal conversion facilities privilege tax and the lignite research tax, and an exemption from the coal severance tax; to repeal section 57-60-02.2 of the North Dakota Century Code, relati",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 05/06",
+      "date": "2025-06-11",
+      "published_at": "2025-06-11",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1279/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "congress-06dbd749add16dcbf6debb",
       "source_id": "congress",
       "title": "Mens Rea Reform Act of 2025",
@@ -369166,7 +369189,7 @@
       "date": "2025-05-19",
       "published_at": "2025-05-19",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB105/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -371309,7 +371332,7 @@
       "date": "2025-05-07",
       "published_at": "2025-05-07",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB364/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -371971,6 +371994,29 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-8655a1c4817ffec41f6901",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/c53cf7ff-6b25-4193-adb7-c6e19a549cf4",
+      "identifier": "HB 1216",
+      "session": "69",
+      "title": "AN ACT to create and enact a new section to chapter 26.1-36 of the North Dakota Century Code, relating to out-of-pocket expenses for prescription drugs; to amend and reenact section 26.1-36.6-03 of the North Dakota Century Code, relating to self-insurance health care plans; to provide for application; and to provide an effective date.",
+      "topic": "Healthcare",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/29",
+      "date": "2025-05-02",
+      "published_at": "2025-05-02",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1216/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-511c0ebac40164a18a3c52",
       "source_id": "openstates",
       "type": "state_bill",
@@ -372340,6 +372386,52 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-e22f5bb8057347651d9fea",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/9673d665-ce22-4735-a516-50f0e8a00645",
+      "identifier": "HB 1482",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 15.1-07-03, 15.1-07-04, 21-03-04, 21-03-07, 21-03-11, and 21-03-13 of the North Dakota Century Code, relating to a school district debt limit election, the requirements of a municipal bond election, and the contents of a ballot.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/28",
+      "date": "2025-04-30",
+      "published_at": "2025-04-30",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1482/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8c00bb66770df3b22c641d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/53ccd545-5730-4326-8c43-6a7b5ebe6ddd",
+      "identifier": "HB 1308",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 54-12-33 and 54-12-33.1 of the North Dakota Century Code, relating to duties of the human trafficking commission and immunity for reporting human trafficking; to provide a continuing appropriation; and to provide a contingent effective date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/28",
+      "date": "2025-04-30",
+      "published_at": "2025-04-30",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1308/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-5543b521062578a9dea747",
       "source_id": "openstates",
       "type": "state_bill",
@@ -372551,6 +372643,29 @@
       "updated_at": "2026-11-17",
       "retrieved_at": "2026-12-08T05:13:28Z",
       "source_url": "https://openstates.org/ia/bills/2025-2026/SSB1234/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f607ab11421cfa26701f4d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/9821d692-6456-4878-b688-3c9abd094ce7",
+      "identifier": "SCR 4007",
+      "session": "69",
+      "title": "A concurrent resolution to amend and reenact section 9 of article III and section 16 of article IV of the Constitution of North Dakota, relating to requiring each resolution adopted by the legislative assembly proposing a constitutional amendment and each initiative petition and measure proposing a constitutional amendment to be comprised of a single subject.",
+      "topic": "Housing",
+      "subjects": [],
+      "classification": [
+        "concurrent resolution"
+      ],
+      "action": "Filed with Secretary Of State 04/29",
+      "date": "2025-04-29",
+      "published_at": "2025-04-29",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SCR4007/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -372800,6 +372915,52 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-e517f9fc9467e34af310e5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/0da8cadf-9e8f-4fc1-b307-6558f0e7ed14",
+      "identifier": "HB 1300",
+      "session": "69",
+      "title": "A BILL for an Act to create and enact a new section to chapter 54-03 of the North Dakota Century Code, relating to legislative term limits.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Second reading, failed to pass, yeas 28 nays 61",
+      "date": "2025-04-28",
+      "published_at": "2025-04-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1300/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-95efe20637dcb553c4d41a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/36e94af3-5f3d-435c-b398-7f7d53746ff3",
+      "identifier": "SCR 4017",
+      "session": "69",
+      "title": "A concurrent resolution directing the Legislative Management to consider studying the detrimental impacts of pornography.",
+      "topic": "Housing",
+      "subjects": [],
+      "classification": [
+        "concurrent resolution"
+      ],
+      "action": "Filed with Secretary Of State 04/28",
+      "date": "2025-04-28",
+      "published_at": "2025-04-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SCR4017/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-5703bef2327b02e0ca91cf",
       "source_id": "openstates",
       "type": "state_bill",
@@ -372817,8 +372978,8 @@
       "action": "Filed with Secretary Of State 04/23",
       "date": "2025-04-25",
       "published_at": "2025-04-25",
-      "updated_at": "2026-03-18",
-      "retrieved_at": "2026-12-26T17:46:01Z",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nd/bills/69/HB1139/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -372965,6 +373126,29 @@
       "updated_at": "2026-11-19",
       "retrieved_at": "2026-11-23T07:55:12Z",
       "source_url": "https://openstates.org/hi/bills/2025/GM17/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-5fe0eebc6d484fd9d07741",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/cadb306e-b4c4-44a4-8da6-6c00c91d86c2",
+      "identifier": "HB 1318",
+      "session": "69",
+      "title": "AN ACT to create and enact a new section to chapter 28-01.3 of the North Dakota Century Code, relating to pesticide labeling.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/23",
+      "date": "2025-04-25",
+      "published_at": "2025-04-25",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1318/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -373215,6 +373399,121 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-54f3be9a86a46ba98565a0",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/b2518965-8c70-4c38-a178-5ec97be0d0ae",
+      "identifier": "HB 1361",
+      "session": "69",
+      "title": "AN ACT to create and enact a new section to chapter 12.1-41 of the North Dakota Century Code, relating to mandatory minimum sentences for human trafficking offenders; and to provide a penalty.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/22",
+      "date": "2025-04-24",
+      "published_at": "2025-04-24",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1361/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-717b58af3b9bffaa6aafde",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/274dc2c5-b9bc-48ec-b074-9871b2576585",
+      "identifier": "SB 2232",
+      "session": "69",
+      "title": "AN ACT to create and enact a new section to chapter 50-25.1 of the North Dakota Century Code, relating to an exemption for postpartum exposure to controlled substances and alcohol; to amend and reenact sections 50-25.1-16 and 50-25.1-17 of the North Dakota Century Code, relating to reporting requirements for prenatal exposure to controlled substances and alcohol abuse and toxicology test requirements; and to repeal section 50-25.1-18 of the North",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/22",
+      "date": "2025-04-24",
+      "published_at": "2025-04-24",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2232/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f68bd1671d4ab7a34c13a7",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/74789388-4888-46cc-853c-8648801f9c81",
+      "identifier": "SB 2159",
+      "session": "69",
+      "title": "AN ACT to amend and reenact section 15-11-40 of the North Dakota Century Code, relating to projects the state energy research center is permitted to pursue.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/22",
+      "date": "2025-04-24",
+      "published_at": "2025-04-24",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2159/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-9242edbd5ec62977600098",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/3c88283f-30e2-4255-b1ac-a93987d1eaf3",
+      "identifier": "SB 2058",
+      "session": "69",
+      "title": "AN ACT to amend and reenact subsection 5 of section 43-35-13, section 43-35-14, subsection 1 of section 43-35-17, and sections 43-35-21 and 43-35-23 of the North Dakota Century Code, relating to the operations of the board of water well contractors; and to repeal section 43-35-16 of the North Dakota Century Code, relating to the operations of the board of water well contractors.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/22",
+      "date": "2025-04-24",
+      "published_at": "2025-04-24",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2058/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-1b7dc16755ca42b6102a6c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/827beb7f-8431-46dc-a7a4-f9c1b9bd5438",
+      "identifier": "SB 2226",
+      "session": "69",
+      "title": "AN ACT to amend and reenact subsection 1 of section 54-61-01 of the North Dakota Century Code, relating to the commission on legal counsel for indigents; to provide an appropriation; and to provide an effective date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/23",
+      "date": "2025-04-24",
+      "published_at": "2025-04-24",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2226/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-2b8ff9585ab7d931d93643",
       "source_id": "openstates",
       "type": "state_bill",
@@ -373360,6 +373659,29 @@
       "updated_at": "2026-10-30",
       "retrieved_at": "2026-11-23T20:23:29Z",
       "source_url": "https://openstates.org/sc/bills/2025-2026/H4351/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-cea205dc0ce63ec083e50d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/28b6e020-5f2a-438d-b471-27a3cc7b63b0",
+      "identifier": "HB 1169",
+      "session": "69",
+      "title": "A BILL for an Act to create and enact a new section to chapter 37-14 of the North Dakota Century Code, relating to compensation for veterans' benefits; and to provide a penalty.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Second reading, failed to pass, yeas 34 nays 60",
+      "date": "2025-04-22",
+      "published_at": "2025-04-22",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1169/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -373607,6 +373929,144 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-11ec6b3dc2dad9e1d69f13",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/7d36d438-bf5b-4e5c-b2e9-1ec16bb4fbcc",
+      "identifier": "HB 1615",
+      "session": "69",
+      "title": "AN ACT to amend and reenact subsection 2 of section 53-06.1-03 of the North Dakota Century Code, relating to securing approval for a gaming site authorization.",
+      "topic": "Leadership",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/17",
+      "date": "2025-04-21",
+      "published_at": "2025-04-21",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1615/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-39e9ef4a4132ab341a3d09",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/7da75c69-2250-47da-a637-cfe5da9bed16",
+      "identifier": "SB 2120",
+      "session": "69",
+      "title": "AN ACT to provide for a transfer to the highway patrol troopers' retirement system fund.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/17",
+      "date": "2025-04-21",
+      "published_at": "2025-04-21",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2120/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-3e396c94cf48b0cf58320f",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/9f8ae260-6a35-400c-a4c0-cd597d7b3079",
+      "identifier": "HB 1341",
+      "session": "69",
+      "title": "AN ACT to amend and reenact section 12.1-17-01 of the North Dakota Century Code, relating to simple assault; and to provide a penalty.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/17",
+      "date": "2025-04-21",
+      "published_at": "2025-04-21",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1341/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-aa5a637fc0590cb2517598",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/64b88ce0-34d3-4cc5-bb00-a756ffccc068",
+      "identifier": "HB 1592",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 54-17.5-01, 54-17.5-02, 54-17.5-03, 54-17.5-04, and 54-17.5-06 of the North Dakota Century Code, relating to the appointments, operations, and powers of the lignite research council, the powers of the industrial commission, and public record exemptions.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/16",
+      "date": "2025-04-21",
+      "published_at": "2025-04-21",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1592/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-03aaf0282bb964369dce8a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/002a1420-947c-4efc-a1e2-ea8f63b05cd6",
+      "identifier": "SB 2198",
+      "session": "69",
+      "title": "AN ACT to amend and reenact section 37-01-25, subsection 1 of section 37-01-40, and section 37-14-01.1 of the North Dakota Century Code, relating to national guard or federal service leave of absence for state and political subdivision employees and the definition of veteran; and to declare an emergency.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/17",
+      "date": "2025-04-21",
+      "published_at": "2025-04-21",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2198/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4ed1bf4e7088e845f2ab58",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/5ded33be-88da-4564-8257-8004a9fad6b9",
+      "identifier": "SB 2143",
+      "session": "69",
+      "title": "AN ACT to amend and reenact section 57-51.1-07.9 of the North Dakota Century Code, relating to revenue deposited in the state energy research center fund; to provide for a continuing appropriation; and to provide an expiration date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/16",
+      "date": "2025-04-18",
+      "published_at": "2025-04-18",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2143/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-e05ac5bcd3309ff3fcb5a1",
       "source_id": "openstates",
       "type": "state_bill",
@@ -373845,6 +374305,29 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-b3787560e3a2d7b763e2d9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/3883caa1-9030-4535-9984-d6f203eae314",
+      "identifier": "HB 1428",
+      "session": "69",
+      "title": "A BILL for an Act to create and enact a new subsection to section 57-39.2-04 of the North Dakota Century Code, relating to a sales tax exemption for sales of clothing by a thrift store of a nonprofit corporation; and to provide an effective date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Second reading, failed to pass, yeas 37 nays 54",
+      "date": "2025-04-16",
+      "published_at": "2025-04-16",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1428/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-248062717ad4bb23349b8c",
       "source_id": "openstates",
       "type": "state_bill",
@@ -374062,7 +374545,7 @@
       "date": "2025-04-14",
       "published_at": "2025-04-14",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB884/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -374087,8 +374570,100 @@
       "date": "2025-04-14",
       "published_at": "2025-04-14",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB939/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-83f2712a978db803838453",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/4af8f61f-e931-4868-b2f7-5296ccc84abb",
+      "identifier": "HB 1206",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 39-08-01.2 and 39-08-01.4 of the North Dakota Century Code, relating to the special punishment for causing injury or death while operating a vehicle while under the influence of alcohol or any other drugs or substances and to driving while under the influence of alcohol or any other drugs or substances while being accompanied by a minor; to provide a penalty; and to provide for application.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/11",
+      "date": "2025-04-14",
+      "published_at": "2025-04-14",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1206/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-48f50d4e544d9de0ddf235",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/2230488f-ea02-47de-bd25-658d37941588",
+      "identifier": "HB 1241",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 39-10-03.1 and 39-21-26 of the North Dakota Century Code, relating to class B authorized emergency vehicles and special restrictions on lamps on motor vehicles or equipment.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/11",
+      "date": "2025-04-14",
+      "published_at": "2025-04-14",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1241/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-3f2d9d5a4b2bf7f07db4e3",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/b89d3433-e02b-450c-9513-455d1fbfcac6",
+      "identifier": "HB 1408",
+      "session": "69",
+      "title": "A BILL for an Act to amend and reenact section 54-03-02 of the North Dakota Century Code, relating to annually reconvened sessions of the legislative assembly; to provide an effective date; and to provide an expiration date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Second reading, failed to pass, yeas 17 nays 30",
+      "date": "2025-04-14",
+      "published_at": "2025-04-14",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1408/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-21070993bc3dd46947ad90",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/42915a45-6c8a-405b-babf-41a7f0604fc5",
+      "identifier": "HB 1140",
+      "session": "69",
+      "title": "AN ACT to create and enact a new section to chapter 24-01 of the North Dakota Century Code, relating to designating the bridge on state highway 22 in Dickinson as the Specialist Jon P. Fettig Iraq bridge; to provide a continuing appropriation; and to declare an emergency.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/11",
+      "date": "2025-04-14",
+      "published_at": "2025-04-14",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1140/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -375730,6 +376305,75 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-cb425e9f6ccb6756ce8371",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/58c74bb8-d8c5-4fdf-9236-c2415623aa4e",
+      "identifier": "SB 2063",
+      "session": "69",
+      "title": "AN ACT to amend and reenact section 24-02-20 of the North Dakota Century Code, relating to bid delays for construction contracts.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/08",
+      "date": "2025-04-09",
+      "published_at": "2025-04-09",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2063/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-647786ee239acd276b6e3e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/9bb6ff32-ed90-46c9-a517-21ea4bcc41f5",
+      "identifier": "SB 2092",
+      "session": "69",
+      "title": "AN ACT to amend and reenact subsections 7 and 8 of section 26.1-33.4-02 of the North Dakota Century Code, relating to life settlement producer licenses and reporting requirements.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/08",
+      "date": "2025-04-09",
+      "published_at": "2025-04-09",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2092/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-068ec62f3c9df1d91967fe",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/d1ec8f47-aae6-4a5d-9143-eb807b05dd29",
+      "identifier": "SB 2039",
+      "session": "69",
+      "title": "AN ACT to amend and reenact subsection 1 of section 57-02-01 and subdivision a of subsection 15 of section 57-02-08 of the North Dakota Century Code, relating to the definition of agricultural property and the farm structure and improvements property tax exemption; and to provide an effective date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 04/08",
+      "date": "2025-04-09",
+      "published_at": "2025-04-09",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2039/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-f397bbe9aaf00b45070335",
       "source_id": "openstates",
       "type": "state_bill",
@@ -375942,7 +376586,7 @@
       "date": "2025-04-07",
       "published_at": "2025-04-07",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB755/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -376240,6 +376884,29 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-039c6e0934eb2a6355c7de",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/3d0abbc8-5f4c-4060-af55-3a930bea63bb",
+      "identifier": "SB 2052",
+      "session": "69",
+      "title": "A BILL for an Act to amend and reenact section 54-66-13 of the North Dakota Century Code, relating to restrictions on public officials and lobbyists.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Second reading, failed to pass, yeas 1 nays 89",
+      "date": "2025-04-04",
+      "published_at": "2025-04-04",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2052/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-8f32833039ad51c483e65d",
       "source_id": "openstates",
       "type": "state_bill",
@@ -376406,7 +377073,7 @@
       "date": "2025-04-03",
       "published_at": "2025-04-03",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB731/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -376597,7 +377264,7 @@
       "date": "2025-04-02",
       "published_at": "2025-04-02",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB639/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -376622,7 +377289,7 @@
       "date": "2025-04-02",
       "published_at": "2025-04-02",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB506/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -376976,7 +377643,7 @@
       "date": "2025-04-01",
       "published_at": "2025-04-01",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB359/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377097,8 +377764,8 @@
       "action": "Second reading, failed to pass, yeas 4 nays 87",
       "date": "2025-03-28",
       "published_at": "2025-03-28",
-      "updated_at": "2026-03-18",
-      "retrieved_at": "2026-12-26T17:46:01Z",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nd/bills/69/SB2035/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -377713,6 +378380,121 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-29b9c3c164989c2461283e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/d46990df-a08b-477d-ab9c-9402d2c80b51",
+      "identifier": "SB 2136",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 5-04-02 and 5-04-14 of the North Dakota Century Code, relating to wholesaler and brewer relations.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/26",
+      "date": "2025-03-27",
+      "published_at": "2025-03-27",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2136/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6b82c10e7cd241cdc90bdc",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/b8b18f78-9943-4c1d-a34b-bbfda3e0a466",
+      "identifier": "HB 1080",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 43-23.5-01, 43-23.5-07, 43-23.5-08, and 43-23.5-15 and subsection 6 of section 43-23.5-21 of the North Dakota Century Code, relating to the regulation of appraisal management companies.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/26",
+      "date": "2025-03-27",
+      "published_at": "2025-03-27",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1080/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8d54d30dbc7a8abaaf227f",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/0503db43-6bdc-4260-a211-693095c147ba",
+      "identifier": "SB 2064",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 19-03.1-05, 19-03.1-09, and 19-03.1-11 of the North Dakota Century Code, relating to the scheduling of controlled substances; and to declare an emergency.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/26",
+      "date": "2025-03-27",
+      "published_at": "2025-03-27",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2064/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-13fa23eced4bca9537f3ff",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/463214e4-c47a-4c4b-8819-2eb952e28bdc",
+      "identifier": "SB 2127",
+      "session": "69",
+      "title": "AN ACT to create and enact chapter 59-22 of the North Dakota Century Code, relating to the Uniform Electronic Estate Planning Documents Act; and to provide for application.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/26",
+      "date": "2025-03-27",
+      "published_at": "2025-03-27",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2127/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-475ee1ce7e7429cfa70c93",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/38983efb-0689-4981-9e68-19b793f802d9",
+      "identifier": "HB 1543",
+      "session": "69",
+      "title": "AN ACT to provide for a legislative management study regarding prescription drug pricing and the maximum fair price as determined by the federal government.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/26",
+      "date": "2025-03-27",
+      "published_at": "2025-03-27",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1543/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-5f820290b5e2d6ddd57b3a",
       "source_id": "openstates",
       "type": "state_bill",
@@ -377889,7 +378671,7 @@
       "date": "2025-03-26",
       "published_at": "2025-03-26",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB502/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -378011,6 +378793,52 @@
       "updated_at": "2026-12-22",
       "retrieved_at": "2026-12-25T06:34:35Z",
       "source_url": "https://openstates.org/ks/bills/2025-2026/SR1717/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-65b054b6fe778925a7574e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/361a7283-6efc-4127-8e62-b6f6eac2e65a",
+      "identifier": "SB 2122",
+      "session": "69",
+      "title": "AN ACT to create and enact chapter 32-10.1 and a new section to chapter 32-19.2 of the North Dakota Century Code, relating to the Uniform Commercial Real Estate Receivership Act and trustees for commercial buildings during foreclosures; to provide for a legislative management study; and to provide for application.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/25",
+      "date": "2025-03-26",
+      "published_at": "2025-03-26",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2122/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-dd4cdfa7c310e04e9b0e53",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/e655acea-5ff4-4717-adca-f6937c070f66",
+      "identifier": "SB 2038",
+      "session": "69",
+      "title": "AN ACT to amend and reenact subsection 17 of section 57-01-02 of the North Dakota Century Code, relating to the ability of the tax commissioner to make disclosures regarding taxpayers receiving tax incentives; and to provide for retroactive application.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 03/25",
+      "date": "2025-03-26",
+      "published_at": "2025-03-26",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2038/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -378189,7 +379017,7 @@
       "date": "2025-03-25",
       "published_at": "2025-03-25",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB407/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -378214,7 +379042,7 @@
       "date": "2025-03-25",
       "published_at": "2025-03-25",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB446/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -378239,7 +379067,7 @@
       "date": "2025-03-25",
       "published_at": "2025-03-25",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB470/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -378597,6 +379425,29 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-43a325f369ff4b0948c8b3",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/5252e174-209d-42d3-a337-75e6d112e5e7",
+      "identifier": "HB 1568",
+      "session": "69",
+      "title": "A BILL for an Act to create and enact a new chapter to title 54 of the North Dakota Century Code, relating to the creation of the North Dakota Ireland trade commission; to provide for a  legislative management report; and to provide an expiration date.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Second reading, failed to pass, yeas 18 nays 26",
+      "date": "2025-03-24",
+      "published_at": "2025-03-24",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/HB1568/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-e8e5680d3e1cf086973bcf",
       "source_id": "openstates",
       "type": "state_bill",
@@ -378866,7 +379717,7 @@
       "date": "2025-03-20",
       "published_at": "2025-03-20",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB293/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -379391,7 +380242,7 @@
       "date": "2025-03-18",
       "published_at": "2025-03-18",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/SB308/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -380247,6 +381098,29 @@
       "updated_at": "2026-11-19",
       "retrieved_at": "2026-11-23T07:55:12Z",
       "source_url": "https://openstates.org/hi/bills/2025/SCR217/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-edec24e533679319241da0",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "external_id": "ocd-bill/c00530fa-b9b7-4104-8e06-72f9960b1704",
+      "identifier": "SB 2028",
+      "session": "69",
+      "title": "AN ACT to amend and reenact sections 6-01-01.1, 6-01-04, 6-01-10, 6-01-11, and 6-01-16 of the North Dakota Century Code, relating to the budget approval process and reports of the department of financial institutions; to provide a continuing appropriation; to provide for a report; and to provide an expiration date.",
+      "topic": "Leadership",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Filed with Secretary Of State 02/25",
+      "date": "2025-03-12",
+      "published_at": "2025-03-12",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-28T19:15:50Z",
+      "source_url": "https://openstates.org/nd/bills/69/SB2028/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -382186,7 +383060,7 @@
       "date": "2025-02-26",
       "published_at": "2025-02-26",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:49Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB195/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -385356,7 +386230,7 @@
       "date": "2025-02-03",
       "published_at": "2025-02-03",
       "updated_at": "2026-11-05",
-      "retrieved_at": "2026-12-27T17:01:45Z",
+      "retrieved_at": "2026-12-28T19:15:50Z",
       "source_url": "https://openstates.org/nc/bills/2025/HB12/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -389491,9 +390365,9 @@
       "id": "pollresults",
       "name": "PollResults.org structured poll feed",
       "status": "operational",
-      "last_success": "2026-12-28T07:02:54Z",
+      "last_success": "2026-12-28T19:15:46Z",
       "url": "https://pollresults.org/",
-      "last_attempt": "2026-12-28T07:02:54Z",
+      "last_attempt": "2026-12-28T19:15:46Z",
       "last_error": null
     },
     {
@@ -389502,7 +390376,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-12-18T01:34:50Z",
       "url": "https://votehub.com/polls/api/",
-      "last_attempt": "2026-12-28T07:02:52Z",
+      "last_attempt": "2026-12-28T19:15:43Z",
       "last_error": "HTTP Error 410: Gone"
     },
     {
@@ -389520,7 +390394,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:38Z",
       "url": "https://api.open.fec.gov/developers/",
-      "last_attempt": "2026-12-28T07:02:55Z",
+      "last_attempt": "2026-12-28T19:15:46Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
@@ -389529,16 +390403,16 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:40Z",
       "url": "https://api.congress.gov/",
-      "last_attempt": "2026-12-28T07:02:55Z",
+      "last_attempt": "2026-12-28T19:15:47Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "openstates",
       "name": "OpenStates state-legislation API",
       "status": "operational",
-      "last_success": "2026-12-28T07:03:57Z",
+      "last_success": "2026-12-28T19:15:50Z",
       "url": "https://docs.openstates.org/api-v3/",
-      "last_attempt": "2026-12-28T07:03:57Z",
+      "last_attempt": "2026-12-28T19:15:50Z",
       "last_error": null
     },
     {
@@ -389565,286 +390439,6 @@
   ],
   "feed_freshness": "recent-success",
   "harvest": [
-    {
-      "id": "openstates-d2701a709a761bc4eca11c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-536c07d8c2471f80a0f8b1",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-ca33074b18e81b94bb6210",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-17f8d99f6c83f81a3a3ba9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-4937b3fc0e5302376d032d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-a731fef336f6f95a3a6b77",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-7658c57557408aadc9432d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-7df726636e1dbf7c91f8d4",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-43e9ce69cdc1c7624b42c9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-860d07a6ce71d91517f548",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-007b45780c7dc5b9a22441",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-e07ee45b2745ffd22163a5",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-c904076fb9365c9fd25b92",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f862ca58998447b37b4d16",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f506edf90c359532e9d61f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-e38cbcc571be1597135124",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-8ebfceb6f91f5d08a905bd",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f27778c3fd72f2aaadf6fe",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-22f80763bcec2a52626f6b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-dbe33ee13bfd02415dd759",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-ddc6d0743dc4036c3ec032",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f5057ea2de80fc8c56f51a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-71f4a01452915f38cf5cfb",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-83c39641ecb2f1081bb7f8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-0a56e2605a03fdafb5a9fb",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-45ca77539f512d9a5cfe44",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-045902960979899d1cbfea",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-b03b83f9f6b2d4c7be4677",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-adca1bce53cbea1ec88ef3",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f094fc0100d0a5cc25c6a8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-c1d1f23673047b399d6ca8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-38aef270377a3d31c53120",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-2cccac69252cf0fde56a8e",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-bfd21c58f95bfd55cbf853",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-598c28130d3df1ff1cc55d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-8a5d25142118bbd40fff9a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-4d67277159a711ef863eb2",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-295093895f6a3cc7b74563",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-6169fe8b311a9a14b26ad7",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-33bf573549351ba732965a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
     {
       "id": "openstates-7904ef531696a449ba9d37",
       "kind": "legislation",
@@ -391314,6 +391908,286 @@
       "source_id": "openstates",
       "change": "new",
       "collected_at": "2026-12-27T22:30:54Z"
+    },
+    {
+      "id": "openstates-83f2712a978db803838453",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-54f3be9a86a46ba98565a0",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-717b58af3b9bffaa6aafde",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-11ec6b3dc2dad9e1d69f13",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-b3787560e3a2d7b763e2d9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-f68bd1671d4ab7a34c13a7",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-cb425e9f6ccb6756ce8371",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-48f50d4e544d9de0ddf235",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-cea205dc0ce63ec083e50d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-39e9ef4a4132ab341a3d09",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-8655a1c4817ffec41f6901",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-43a325f369ff4b0948c8b3",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-e517f9fc9467e34af310e5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-874a9f963d36f2933ccb7e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-647786ee239acd276b6e3e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-f607ab11421cfa26701f4d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-5fe0eebc6d484fd9d07741",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-29b9c3c164989c2461283e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-4ed1bf4e7088e845f2ab58",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-65b054b6fe778925a7574e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-9242edbd5ec62977600098",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-6b82c10e7cd241cdc90bdc",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-dd4cdfa7c310e04e9b0e53",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-068ec62f3c9df1d91967fe",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-3e396c94cf48b0cf58320f",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-aa5a637fc0590cb2517598",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-6d19c6bbc309d9aacd85b9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-8d54d30dbc7a8abaaf227f",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-edec24e533679319241da0",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-13fa23eced4bca9537f3ff",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-95efe20637dcb553c4d41a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-475ee1ce7e7429cfa70c93",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-1b7dc16755ca42b6102a6c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-03aaf0282bb964369dce8a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-039c6e0934eb2a6355c7de",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-3f2d9d5a4b2bf7f07db4e3",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-e22f5bb8057347651d9fea",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-5703bef2327b02e0ca91cf",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-8c00bb66770df3b22c641d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-21070993bc3dd46947ad90",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-28T19:15:50Z"
     }
   ]
 }
