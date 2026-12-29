@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:15:50Z",
+  "generated_at": "2026-12-29T03:04:51Z",
   "states": [
     {
       "state": "AL",
@@ -419,7 +419,7 @@
       "state": "WA",
       "name": "Washington",
       "poll_records": 0,
-      "state_legislative_records": 259,
+      "state_legislative_records": 266,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"
@@ -446,7 +446,7 @@
       "state": "WY",
       "name": "Wyoming",
       "poll_records": 0,
-      "state_legislative_records": 239,
+      "state_legislative_records": 240,
       "debate_records": 0,
       "verified_state_poll_coverage": false,
       "note": "No state-specific estimate inferred from national records"

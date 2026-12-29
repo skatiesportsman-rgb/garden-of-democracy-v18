@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:15:50Z",
+  "generated_at": "2026-12-29T03:04:51Z",
   "live_collection_verified": true,
   "data_note": "Every record is published, date-labeled and source-linked. Public API integrations are enabled only after a successful runtime ingestion; gaps are not imputed.",
   "polls": [
@@ -91566,6 +91566,834 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-b361787f3e6adc91e6e873",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/95541f9e-aa98-4556-8037-3ec455e2c738",
+      "identifier": "SF 28",
+      "session": "2027",
+      "title": "Wyoming Personal Data Ownership Act.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF28/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-46c130bae93c88b5b3ced5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/4a0fa89b-5f4b-4f8e-a26e-4eab802ef507",
+      "identifier": "SF 29",
+      "session": "2027",
+      "title": "Wyoming stable tokens-state payments and receipts.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF29/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b5f03bb9417c92ace804e8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/668d6321-5472-4214-af25-6bd0bb266b56",
+      "identifier": "SJ 1",
+      "session": "2027",
+      "title": "Horse management methods.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SJ1/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e3d8d4f44ac573f507b040",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/507734ba-1039-43ea-8ea1-ed62cfbbea4c",
+      "identifier": "SF 27",
+      "session": "2027",
+      "title": "Wild horses criminal penalty-repeal.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF27/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-00f265ab74692bb5656d84",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/df8658cc-77a1-4480-a1d8-ffcd7ded3319",
+      "identifier": "SF 26",
+      "session": "2027",
+      "title": "K-12 school facilities safety and security appropriation.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF26/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-26183bceda53ddcfac80cf",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/03aacf3d-7745-4ddd-a65a-1b7865f41445",
+      "identifier": "SF 25",
+      "session": "2027",
+      "title": "Payment of benefits to charitable organizations.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF25/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-ae138cd13d989e453b3d97",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/fd1d047d-4755-4be0-95ee-8c895eb26853",
+      "identifier": "SF 23",
+      "session": "2027",
+      "title": "Young entrepreneurs-limiting license requirements.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF23/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-26fbed4e68af4ef9b1e8ab",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/dad64760-0bee-4834-a35f-d03a5059236b",
+      "identifier": "SF 24",
+      "session": "2027",
+      "title": "Life resource center-seclusion and restraints.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF24/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-9e86dd5b4c570158106fa8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/1640de7a-e14d-43eb-9946-6c8f88073d1b",
+      "identifier": "SF 20",
+      "session": "2027",
+      "title": "K-12 school facilities routine and major maintenance.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF20/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-2977a842cf66b3b4d6f1e9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/5759fc4e-dad5-4438-a656-878f8eb2c893",
+      "identifier": "SF 21",
+      "session": "2027",
+      "title": "State parks-bicycle recreational trail fees.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF21/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-66bd24c474a6e039f34711",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/85d91632-19e0-4c65-9f75-680bfa7f93ed",
+      "identifier": "SF 22",
+      "session": "2027",
+      "title": "Ticket sales and resales-refund guarantee.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF22/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-41e924531134b83b7faecc",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/82a11285-3f33-4e43-a2aa-86fc1496bea8",
+      "identifier": "SF 19",
+      "session": "2027",
+      "title": "Commercial service airports-county liquor licenses.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF19/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-be3064cf353c8a3ce5ba97",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/fd0d5c3c-146e-4620-a4f6-dc33769d44e0",
+      "identifier": "SF 13",
+      "session": "2027",
+      "title": "Removing lookback periods for domestic battery.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF13/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-7b45dd5076fe783fbaac9a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/174258a9-7957-4c98-b3d6-14e0dc029e76",
+      "identifier": "SF 16",
+      "session": "2027",
+      "title": "Maximum probation period for misdemeanor offenses.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF16/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-7de9641d5e80020ccbecca",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/0f9f5354-22e0-4dad-8983-2f5df4f4ea51",
+      "identifier": "SF 15",
+      "session": "2027",
+      "title": "Interference with peace officer-substance testing warrant.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF15/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-35e356469d5830ab661d74",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/3810a123-c484-423c-9c70-8cc2185c1402",
+      "identifier": "SF 14",
+      "session": "2027",
+      "title": "Homicide by vehicle-amendments.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF14/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-c4d58e48f2684ab76b136c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/9e94de8c-5347-4fde-809c-3bf016dac62b",
+      "identifier": "SF 17",
+      "session": "2027",
+      "title": "Sexually based offenses-penalty amendments.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF17/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-ded658c7b0c2247e8740c0",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/e314dd7d-3667-4e7f-8cb6-14edf4fa97ed",
+      "identifier": "SF 18",
+      "session": "2027",
+      "title": "Felony offenses-penalty consistency amendments.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF18/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-443b621e708fe61aebadcd",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/ae08600c-2175-410b-b006-e496388a4c9a",
+      "identifier": "SF 10",
+      "session": "2027",
+      "title": "Wyoming Digital Asset Authority.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF10/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-2e3dba34ae1d6b924765f7",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/e6b7fa1d-1de4-4133-98cb-54fad5f4c024",
+      "identifier": "SF 11",
+      "session": "2027",
+      "title": "Utilities-electricity service exemptions.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF11/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6d08b03d05b8181cb2ad9c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/0e3e67fb-501e-4bc9-b3bf-99c279d0f285",
+      "identifier": "SF 9",
+      "session": "2027",
+      "title": "Modification of charter school resources.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF9/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f45c58df83d622842c8a05",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/c3f54355-f839-4ab1-acc8-a66c296c8b9b",
+      "identifier": "SF 6",
+      "session": "2027",
+      "title": "K-12 physical education requirements.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF6/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6c2b04939db561a16e8987",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/18236ce0-4e90-481e-baba-731765e43701",
+      "identifier": "SF 8",
+      "session": "2027",
+      "title": "K-12 public school student discipline.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF8/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-21b540e0e813420f9e187f",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/60df9cff-79c2-4fc2-848b-0e500e9158f3",
+      "identifier": "SF 7",
+      "session": "2027",
+      "title": "Modification of charter school resources-1.",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF7/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-c5548e2a61452169d6807d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/53e08928-edc0-482b-b1dc-e09bad98f282",
+      "identifier": "SF 4",
+      "session": "2027",
+      "title": "Industrial siting-upfront impact assistance payments.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF4/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-03f727a7b60bff320ff5e9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/08b478f1-998d-43eb-94da-bea121f469e7",
+      "identifier": "SF 2",
+      "session": "2027",
+      "title": "Firefighter survivor pension benefits-amendments.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF2/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-ac6230bc3a8ab9228e5320",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/a48c8d26-a108-4635-8e58-583f0f3bcd13",
+      "identifier": "SF 5",
+      "session": "2027",
+      "title": "Wyoming business council-program amendments and repeal.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF5/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-5557dc48ed930799858744",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/5d81199d-e750-4647-ac6b-78075fc2008d",
+      "identifier": "SF 3",
+      "session": "2027",
+      "title": "Industrial siting-mineral processing facility exemption.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF3/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4e2a36fc7d575b3cca7fff",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/cebd847c-375f-48b7-9034-04b13874682d",
+      "identifier": "SB 5161",
+      "session": "2027-2028",
+      "title": "Restricting unnegotiated provider contract changes by health carriers.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/SB5161/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-2fe12c76e825d26c35cfcd",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/75522242-f70b-45b8-904c-8d2b8e0744e4",
+      "identifier": "SB 5160",
+      "session": "2027-2028",
+      "title": "Removing federal funding from the dedicated home visiting services account.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/SB5160/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6fa09d16e6cf76f6d3204b",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/cd1e1c98-3472-4c3f-b136-458f32bce352",
+      "identifier": "SB 5159",
+      "session": "2027-2028",
+      "title": "Concerning a performance audit of partial confinement programs at the department of corrections.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/SB5159/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b71084ccc65932da5d50a4",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/53b58495-e7b1-4316-bfde-e6990abb5ad7",
+      "identifier": "SB 5158",
+      "session": "2027-2028",
+      "title": "Concerning validated assessment tools used by the department of children, youth, and families at juvenile rehabilitation institutions.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/SB5158/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-91df50411599d6037f95ff",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/ffb3294d-4c9d-4d2f-a5f9-3e5db383f204",
+      "identifier": "HB 1161",
+      "session": "2027-2028",
+      "title": "Creating the youth development fund account to increase access to positive youth development programs.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/HB1161/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-1af9ed60f257c8d8c2e153",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/b4f3b3f7-0ae8-4a72-8961-8f7e66fa4cab",
+      "identifier": "HB 1159",
+      "session": "2027-2028",
+      "title": "Authorizing off-cycle amendments to the state building code under emergency proclamations by the governor.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/HB1159/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-450761dd25fc02d617bb5e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "external_id": "ocd-bill/b6c76234-21e7-4aec-82fc-d5adbb6f5309",
+      "identifier": "HB 1160",
+      "session": "2027-2028",
+      "title": "Enacting the uniform transfers to minors act (2026).",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Prefiled for introduction.",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:48Z",
+      "source_url": "https://openstates.org/wa/bills/2027-2028/HB1160/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-505264272be1a04c80ab7c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "external_id": "ocd-bill/ad5e6a72-c2bb-40cd-8f9c-9f97b34d2a4f",
+      "identifier": "SF 12",
+      "session": "2027",
+      "title": "Digital identifier framework-secretary of state.",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "S Received for Introduction",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:51Z",
+      "source_url": "https://openstates.org/wy/bills/2027/SF12/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-9928ea258e5f2d551ebee2",
       "source_id": "openstates",
       "type": "state_bill",
@@ -91584,7 +92412,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF37/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91607,7 +92435,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF35/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91630,7 +92458,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF36/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91653,7 +92481,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF34/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91676,7 +92504,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB44/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91699,7 +92527,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF38/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91722,7 +92550,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF39/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91745,7 +92573,7 @@
       "date": "2026-12-26",
       "published_at": "2026-12-26",
       "updated_at": "2026-12-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB43/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91950,7 +92778,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5153/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91973,7 +92801,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5156/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -91996,7 +92824,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5155/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92019,7 +92847,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5154/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92042,7 +92870,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-25",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5157/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92065,7 +92893,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1157/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92088,7 +92916,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1151/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92111,7 +92939,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1158/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92134,7 +92962,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1156/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92157,7 +92985,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1154/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92180,7 +93008,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1150/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92203,7 +93031,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1152/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92226,7 +93054,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1155/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -92249,7 +93077,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1153/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -93856,7 +94684,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1140/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -93879,7 +94707,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1137/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -93902,7 +94730,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5151/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -93925,7 +94753,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/SB5152/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -94299,7 +95127,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF32/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -94322,7 +95150,7 @@
       "date": "2026-12-23",
       "published_at": "2026-12-23",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF33/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -96111,7 +96939,7 @@
       "date": "2026-12-22",
       "published_at": "2026-12-22",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:51Z",
       "source_url": "https://openstates.org/wy/bills/2027/SF31/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -100038,7 +100866,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1126/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -100176,7 +101004,7 @@
       "date": "2026-12-21",
       "published_at": "2026-12-21",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1122/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -101811,52 +102639,6 @@
       "updated_at": "2026-12-21",
       "retrieved_at": "2026-12-27T01:43:13Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB36/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-b361787f3e6adc91e6e873",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/95541f9e-aa98-4556-8037-3ec455e2c738",
-      "identifier": "SF 28",
-      "session": "2027",
-      "title": "Wyoming Personal Data Ownership Act.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-19",
-      "published_at": "2026-12-19",
-      "updated_at": "2026-12-19",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF28/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-46c130bae93c88b5b3ced5",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/4a0fa89b-5f4b-4f8e-a26e-4eab802ef507",
-      "identifier": "SF 29",
-      "session": "2027",
-      "title": "Wyoming stable tokens-state payments and receipts.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-19",
-      "published_at": "2026-12-19",
-      "updated_at": "2026-12-19",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF29/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -106050,7 +106832,7 @@
       "date": "2026-12-18",
       "published_at": "2026-12-18",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1112/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -111096,52 +111878,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-b5f03bb9417c92ace804e8",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/668d6321-5472-4214-af25-6bd0bb266b56",
-      "identifier": "SJ 1",
-      "session": "2027",
-      "title": "Horse management methods.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17",
-      "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SJ1/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-e3d8d4f44ac573f507b040",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/507734ba-1039-43ea-8ea1-ed62cfbbea4c",
-      "identifier": "SF 27",
-      "session": "2027",
-      "title": "Wild horses criminal penalty-repeal.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17",
-      "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF27/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-a2bba5293a85310771d1c5",
       "source_id": "openstates",
       "type": "state_bill",
@@ -114708,7 +115444,7 @@
       "date": "2026-12-17",
       "published_at": "2026-12-17",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1105/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -115277,7 +116013,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1093/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -115507,7 +116243,7 @@
       "date": "2026-12-16",
       "published_at": "2026-12-16",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1097/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -116780,29 +117516,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-00f265ab74692bb5656d84",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/df8658cc-77a1-4480-a1d8-ffcd7ded3319",
-      "identifier": "SF 26",
-      "session": "2027",
-      "title": "K-12 school facilities safety and security appropriation.",
-      "topic": "Education",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16",
-      "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF26/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-17f8d99f6c83f81a3a3ba9",
       "source_id": "openstates",
       "type": "state_bill",
@@ -116823,29 +117536,6 @@
       "updated_at": "2026-12-21",
       "retrieved_at": "2026-12-27T01:43:13Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB34/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-26183bceda53ddcfac80cf",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/03aacf3d-7745-4ddd-a65a-1b7865f41445",
-      "identifier": "SF 25",
-      "session": "2027",
-      "title": "Payment of benefits to charitable organizations.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-16",
-      "published_at": "2026-12-16",
-      "updated_at": "2026-12-16",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF25/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -123054,7 +123744,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:48Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1068/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -123077,7 +123767,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1077/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -123100,7 +123790,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1076/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -123123,7 +123813,7 @@
       "date": "2026-12-14",
       "published_at": "2026-12-14",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1057/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -123240,52 +123930,6 @@
       "updated_at": "2026-12-15",
       "retrieved_at": "2026-12-27T01:43:13Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB27/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-ae138cd13d989e453b3d97",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/fd1d047d-4755-4be0-95ee-8c895eb26853",
-      "identifier": "SF 23",
-      "session": "2027",
-      "title": "Young entrepreneurs-limiting license requirements.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-12",
-      "published_at": "2026-12-12",
-      "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF23/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-26fbed4e68af4ef9b1e8ab",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/dad64760-0bee-4834-a35f-d03a5059236b",
-      "identifier": "SF 24",
-      "session": "2027",
-      "title": "Life resource center-seclusion and restraints.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-12",
-      "published_at": "2026-12-12",
-      "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF24/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -124640,7 +125284,7 @@
       "date": "2026-12-11",
       "published_at": "2026-12-11",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1046/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -124732,7 +125376,7 @@
       "date": "2026-12-11",
       "published_at": "2026-12-11",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1054/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -126644,75 +127288,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-9e86dd5b4c570158106fa8",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/1640de7a-e14d-43eb-9946-6c8f88073d1b",
-      "identifier": "SF 20",
-      "session": "2027",
-      "title": "K-12 school facilities routine and major maintenance.",
-      "topic": "Education",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10",
-      "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF20/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-2977a842cf66b3b4d6f1e9",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/5759fc4e-dad5-4438-a656-878f8eb2c893",
-      "identifier": "SF 21",
-      "session": "2027",
-      "title": "State parks-bicycle recreational trail fees.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10",
-      "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF21/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-66bd24c474a6e039f34711",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/85d91632-19e0-4c65-9f75-680bfa7f93ed",
-      "identifier": "SF 22",
-      "session": "2027",
-      "title": "Ticket sales and resales-refund guarantee.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-10",
-      "published_at": "2026-12-10",
-      "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-27T01:43:13Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF22/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-58ca27a6f5ee6b66db84a6",
       "source_id": "openstates",
       "type": "state_bill",
@@ -127014,7 +127589,7 @@
       "date": "2026-12-10",
       "published_at": "2026-12-10",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1039/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -130286,29 +130861,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-41e924531134b83b7faecc",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/82a11285-3f33-4e43-a2aa-86fc1496bea8",
-      "identifier": "SF 19",
-      "session": "2027",
-      "title": "Commercial service airports-county liquor licenses.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-09",
-      "published_at": "2026-12-09",
-      "updated_at": "2026-12-14",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF19/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-43b5389f46812c0d61d205",
       "source_id": "openstates",
       "type": "state_bill",
@@ -132017,144 +132569,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-be3064cf353c8a3ce5ba97",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/fd0d5c3c-146e-4620-a4f6-dc33769d44e0",
-      "identifier": "SF 13",
-      "session": "2027",
-      "title": "Removing lookback periods for domestic battery.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "updated_at": "2026-12-12",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF13/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-7b45dd5076fe783fbaac9a",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/174258a9-7957-4c98-b3d6-14e0dc029e76",
-      "identifier": "SF 16",
-      "session": "2027",
-      "title": "Maximum probation period for misdemeanor offenses.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "updated_at": "2026-12-12",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF16/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-7de9641d5e80020ccbecca",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/0f9f5354-22e0-4dad-8983-2f5df4f4ea51",
-      "identifier": "SF 15",
-      "session": "2027",
-      "title": "Interference with peace officer-substance testing warrant.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "updated_at": "2026-12-12",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF15/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-35e356469d5830ab661d74",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/3810a123-c484-423c-9c70-8cc2185c1402",
-      "identifier": "SF 14",
-      "session": "2027",
-      "title": "Homicide by vehicle-amendments.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "updated_at": "2026-12-12",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF14/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-c4d58e48f2684ab76b136c",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/9e94de8c-5347-4fde-809c-3bf016dac62b",
-      "identifier": "SF 17",
-      "session": "2027",
-      "title": "Sexually based offenses-penalty amendments.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "updated_at": "2026-12-12",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF17/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-ded658c7b0c2247e8740c0",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/e314dd7d-3667-4e7f-8cb6-14edf4fa97ed",
-      "identifier": "SF 18",
-      "session": "2027",
-      "title": "Felony offenses-penalty consistency amendments.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-08",
-      "published_at": "2026-12-08",
-      "updated_at": "2026-12-12",
-      "retrieved_at": "2026-12-19T14:24:15Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF18/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-a2890f12e574193f09ce7c",
       "source_id": "openstates",
       "type": "state_bill",
@@ -132412,7 +132826,7 @@
       "date": "2026-12-08",
       "published_at": "2026-12-08",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HJR4201/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -135080,7 +135494,7 @@
       "date": "2026-12-07",
       "published_at": "2026-12-07",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wa/bills/2027-2028/HB1004/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -135183,52 +135597,6 @@
       "updated_at": "2026-12-04",
       "retrieved_at": "2026-12-06T21:58:44Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB12/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-443b621e708fe61aebadcd",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/ae08600c-2175-410b-b006-e496388a4c9a",
-      "identifier": "SF 10",
-      "session": "2027",
-      "title": "Wyoming Digital Asset Authority.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04",
-      "updated_at": "2026-12-04",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF10/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-2e3dba34ae1d6b924765f7",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/e6b7fa1d-1de4-4133-98cb-54fad5f4c024",
-      "identifier": "SF 11",
-      "session": "2027",
-      "title": "Utilities-electricity service exemptions.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-04",
-      "published_at": "2026-12-04",
-      "updated_at": "2026-12-04",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF11/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -141601,98 +141969,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-6d08b03d05b8181cb2ad9c",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/0e3e67fb-501e-4bc9-b3bf-99c279d0f285",
-      "identifier": "SF 9",
-      "session": "2027",
-      "title": "Modification of charter school resources.",
-      "topic": "Education",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01",
-      "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF9/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-f45c58df83d622842c8a05",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/c3f54355-f839-4ab1-acc8-a66c296c8b9b",
-      "identifier": "SF 6",
-      "session": "2027",
-      "title": "K-12 physical education requirements.",
-      "topic": "Education",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01",
-      "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF6/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-6c2b04939db561a16e8987",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/18236ce0-4e90-481e-baba-731765e43701",
-      "identifier": "SF 8",
-      "session": "2027",
-      "title": "K-12 public school student discipline.",
-      "topic": "Education",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01",
-      "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF8/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-21b540e0e813420f9e187f",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/60df9cff-79c2-4fc2-848b-0e500e9158f3",
-      "identifier": "SF 7",
-      "session": "2027",
-      "title": "Modification of charter school resources-1.",
-      "topic": "Education",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-12-01",
-      "published_at": "2026-12-01",
-      "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF7/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-b81b542473f332af7ea0d7",
       "source_id": "openstates",
       "type": "state_bill",
@@ -145056,29 +145332,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-c5548e2a61452169d6807d",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/53e08928-edc0-482b-b1dc-e09bad98f282",
-      "identifier": "SF 4",
-      "session": "2027",
-      "title": "Industrial siting-upfront impact assistance payments.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30",
-      "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF4/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-d2e75c55958440d134e176",
       "source_id": "openstates",
       "type": "state_bill",
@@ -145122,75 +145375,6 @@
       "updated_at": "2026-11-30",
       "retrieved_at": "2026-12-06T21:58:44Z",
       "source_url": "https://openstates.org/wy/bills/2027/HB2/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-03f727a7b60bff320ff5e9",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/08b478f1-998d-43eb-94da-bea121f469e7",
-      "identifier": "SF 2",
-      "session": "2027",
-      "title": "Firefighter survivor pension benefits-amendments.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30",
-      "updated_at": "2026-11-30",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF2/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-ac6230bc3a8ab9228e5320",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/a48c8d26-a108-4635-8e58-583f0f3bcd13",
-      "identifier": "SF 5",
-      "session": "2027",
-      "title": "Wyoming business council-program amendments and repeal.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30",
-      "updated_at": "2026-11-30",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF5/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-5557dc48ed930799858744",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "WY",
-      "jurisdiction": "Wyoming",
-      "external_id": "ocd-bill/5d81199d-e750-4647-ac6b-78075fc2008d",
-      "identifier": "SF 3",
-      "session": "2027",
-      "title": "Industrial siting-mineral processing facility exemption.",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Bill Number Assigned",
-      "date": "2026-11-30",
-      "published_at": "2026-11-30",
-      "updated_at": "2026-11-30",
-      "retrieved_at": "2026-12-06T21:58:44Z",
-      "source_url": "https://openstates.org/wy/bills/2027/SF3/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -229852,7 +230036,7 @@
       "date": "2026-08-13",
       "published_at": "2026-08-13",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4354/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -230169,7 +230353,7 @@
       "date": "2026-08-13",
       "published_at": "2026-08-13",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4452/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -243452,7 +243636,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4437/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -243478,7 +243662,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4415/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -243504,7 +243688,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB5168/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -243529,7 +243713,7 @@
       "date": "2026-06-29",
       "published_at": "2026-06-29",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4215/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -244825,7 +245009,7 @@
       "date": "2026-06-26",
       "published_at": "2026-06-26",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/HB4575/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245371,7 +245555,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB200/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245396,7 +245580,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB197/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245421,7 +245605,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB878/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -245446,7 +245630,7 @@
       "date": "2026-06-25",
       "published_at": "2026-06-25",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB194/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -247224,7 +247408,7 @@
       "date": "2026-06-24",
       "published_at": "2026-06-24",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB781/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -247249,7 +247433,7 @@
       "date": "2026-06-24",
       "published_at": "2026-06-24",
       "updated_at": "2026-10-31",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB1033/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272202,7 +272386,7 @@
       "date": "2026-05-07",
       "published_at": "2026-05-07",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB1188/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -279918,7 +280102,7 @@
       "date": "2026-04-21",
       "published_at": "2026-04-21",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB943/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -293078,7 +293262,7 @@
       "date": "2026-04-06",
       "published_at": "2026-04-06",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB992/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -293724,7 +293908,7 @@
       "date": "2026-04-02",
       "published_at": "2026-04-02",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB192/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -297713,7 +297897,7 @@
       "date": "2026-03-30",
       "published_at": "2026-03-30",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB1163/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -298511,7 +298695,7 @@
       "date": "2026-03-27",
       "published_at": "2026-03-27",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB925/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -303941,7 +304125,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB1169/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -304439,7 +304623,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB304/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -304856,7 +305040,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB503/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -305120,7 +305304,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AJR122/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307168,7 +307352,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB921/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307197,7 +307381,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB752/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307225,7 +307409,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB53/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307250,7 +307434,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AJR72/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307276,7 +307460,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB27/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307304,7 +307488,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB1155/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307330,7 +307514,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB653/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307357,7 +307541,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB1016/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307386,7 +307570,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB562/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307412,7 +307596,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB134/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307438,7 +307622,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB252/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307464,7 +307648,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB979/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307491,7 +307675,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SJR8/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307517,7 +307701,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB693/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307546,7 +307730,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB734/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307572,7 +307756,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB508/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307598,7 +307782,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB660/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307626,7 +307810,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB561/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307655,7 +307839,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB503/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307683,7 +307867,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB228/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307711,7 +307895,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB410/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307737,7 +307921,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB364/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307765,7 +307949,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB468/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307796,7 +307980,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB768/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307824,7 +308008,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SB969/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307853,7 +308037,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB319/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307880,7 +308064,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SR4/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -307907,7 +308091,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB1026/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -311865,7 +312049,7 @@
       "date": "2026-03-14",
       "published_at": "2026-03-14",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR68/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -311888,7 +312072,7 @@
       "date": "2026-03-14",
       "published_at": "2026-03-14",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR67/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -322704,7 +322888,7 @@
       "date": "2026-03-03",
       "published_at": "2026-03-03",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR55/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -323326,8 +323510,8 @@
       "action": "Completed legislative action",
       "date": "2026-03-02",
       "published_at": "2026-03-02",
-      "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/HR20/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -327143,7 +327327,7 @@
       "date": "2026-02-24",
       "published_at": "2026-02-24",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR48/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -328285,7 +328469,7 @@
       "date": "2026-02-20",
       "published_at": "2026-02-20",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB1018/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330814,8 +330998,8 @@
       "action": "Completed legislative action",
       "date": "2026-02-16",
       "published_at": "2026-02-16",
-      "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/HR14/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330838,7 +331022,7 @@
       "date": "2026-02-16",
       "published_at": "2026-02-16",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR42/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333110,7 +333294,7 @@
       "date": "2026-02-11",
       "published_at": "2026-02-11",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR33/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333932,7 +334116,7 @@
       "date": "2026-02-10",
       "published_at": "2026-02-10",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB904/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334839,7 +335023,7 @@
       "date": "2026-02-06",
       "published_at": "2026-02-06",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB790/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -335388,8 +335572,8 @@
       "action": "Completed legislative action",
       "date": "2026-02-05",
       "published_at": "2026-02-05",
-      "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/HR9/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -335879,7 +336063,7 @@
       "date": "2026-02-04",
       "published_at": "2026-02-04",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR26/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -335902,7 +336086,7 @@
       "date": "2026-02-04",
       "published_at": "2026-02-04",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR27/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336994,7 +337178,7 @@
       "date": "2026-02-03",
       "published_at": "2026-02-03",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB727/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -338218,7 +338402,7 @@
       "date": "2026-02-02",
       "published_at": "2026-02-02",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR24/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -338937,7 +339121,7 @@
       "date": "2026-01-30",
       "published_at": "2026-01-30",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB682/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -339488,7 +339672,7 @@
       "date": "2026-01-29",
       "published_at": "2026-01-29",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB665/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -339513,7 +339697,7 @@
       "date": "2026-01-29",
       "published_at": "2026-01-29",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB661/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -340010,7 +340194,7 @@
       "date": "2026-01-28",
       "published_at": "2026-01-28",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR19/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -340752,7 +340936,7 @@
       "date": "2026-01-27",
       "published_at": "2026-01-27",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB631/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -341806,7 +341990,7 @@
       "date": "2026-01-22",
       "published_at": "2026-01-22",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR9/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -343165,7 +343349,7 @@
       "date": "2026-01-16",
       "published_at": "2026-01-16",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB452/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -344440,7 +344624,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-23",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SR2/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -344465,7 +344649,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:49Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB68/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -344491,7 +344675,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB165/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -344516,7 +344700,7 @@
       "date": "2026-01-14",
       "published_at": "2026-01-14",
       "updated_at": "2026-12-01",
-      "retrieved_at": "2026-12-26T22:09:18Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wv/bills/2026/SB32/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -347458,7 +347642,7 @@
       "date": "2026-01-08",
       "published_at": "2026-01-08",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:12Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/AB294/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -373394,7 +373578,7 @@
       "date": "2025-04-24",
       "published_at": "2025-04-24",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-27T01:43:13Z",
+      "retrieved_at": "2026-12-29T03:04:50Z",
       "source_url": "https://openstates.org/wi/bills/2025/SJR16/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -390365,9 +390549,9 @@
       "id": "pollresults",
       "name": "PollResults.org structured poll feed",
       "status": "operational",
-      "last_success": "2026-12-28T19:15:46Z",
+      "last_success": "2026-12-29T03:04:47Z",
       "url": "https://pollresults.org/",
-      "last_attempt": "2026-12-28T19:15:46Z",
+      "last_attempt": "2026-12-29T03:04:47Z",
       "last_error": null
     },
     {
@@ -390376,7 +390560,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-12-18T01:34:50Z",
       "url": "https://votehub.com/polls/api/",
-      "last_attempt": "2026-12-28T19:15:43Z",
+      "last_attempt": "2026-12-29T03:04:44Z",
       "last_error": "HTTP Error 410: Gone"
     },
     {
@@ -390394,7 +390578,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:38Z",
       "url": "https://api.open.fec.gov/developers/",
-      "last_attempt": "2026-12-28T19:15:46Z",
+      "last_attempt": "2026-12-29T03:04:47Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
@@ -390403,16 +390587,16 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:40Z",
       "url": "https://api.congress.gov/",
-      "last_attempt": "2026-12-28T19:15:47Z",
+      "last_attempt": "2026-12-29T03:04:48Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "openstates",
       "name": "OpenStates state-legislation API",
       "status": "operational",
-      "last_success": "2026-12-28T19:15:50Z",
+      "last_success": "2026-12-29T03:04:51Z",
       "url": "https://docs.openstates.org/api-v3/",
-      "last_attempt": "2026-12-28T19:15:50Z",
+      "last_attempt": "2026-12-29T03:04:51Z",
       "last_error": null
     },
     {
@@ -390439,279 +390623,6 @@
   ],
   "feed_freshness": "recent-success",
   "harvest": [
-    {
-      "id": "openstates-7904ef531696a449ba9d37",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-44bd5d6304017cd0036717",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f248e9f88b54130935d745",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-5e51e64ba3d084c1a9c54c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-97c8002431c5f800643add",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-b3cdae82e786a4d726e2b4",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-3aae5d2ff01b77c143c599",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-32cf094576cc26cb49f4ac",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-678a2913a9eaaf83898122",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-270a921933e159f1697313",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-e80355778f8d81b642062a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-19ad1c49e3cd5ddd3400f5",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f0b91739f82e45a233c7c6",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-473aa5f3c08867bbfbfe64",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-b02cdd880808aab9d2c212",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-6f71f8412b6ee7b05c4989",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-dcd1c55f5a7533d4db40f4",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-25d6f7e9f55c97dd723e61",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-8b112da165bd60f5ed8de2",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-110108a6590af015dc7bb7",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-3a870a3bba0a5c2a7d26db",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f65c9d8cb276bc58b0bdae",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-0909b8e6648a14718aa164",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-fd8a7b348a4730cb9e6168",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-4c615f3faffc0b0ee6ddce",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-c95f1b4c46d72ecaa1a6b1",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-eb365657953a922d83f280",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-885bf313fe171cd262fb64",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-354665b45928c64fbf33c4",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-5508c8dba047984f6600e2",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-e5e63a1fd0c0c700668f88",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-1ad72a82db180651a44a1f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-00222a9c306653d5232a77",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-200ae3bfc0c21e649bff33",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-f9c0028b25ba0157311d9d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-bc763033d384a7316e1d1a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-df8aeb16b92109f280b4d9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-9d70dd0103d82e1ec9f78d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
-    {
-      "id": "openstates-e0afc365dee38432da48e8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-27T01:43:13Z"
-    },
     {
       "id": "openstates-f78da755f143fb81c071a6",
       "kind": "legislation",
@@ -392188,6 +392099,279 @@
       "source_id": "openstates",
       "change": "new",
       "collected_at": "2026-12-28T19:15:50Z"
+    },
+    {
+      "id": "openstates-4e2a36fc7d575b3cca7fff",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-2fe12c76e825d26c35cfcd",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-6fa09d16e6cf76f6d3204b",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-b71084ccc65932da5d50a4",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-91df50411599d6037f95ff",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-1af9ed60f257c8d8c2e153",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-450761dd25fc02d617bb5e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-7c6ef6de47658b77ce639c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-31227de8ac6973e07cc770",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-73c33a6eb4607fc4728b15",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-35e356469d5830ab661d74",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-21b540e0e813420f9e187f",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-7b45dd5076fe783fbaac9a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-7de9641d5e80020ccbecca",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-ae138cd13d989e453b3d97",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-9e86dd5b4c570158106fa8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-46c130bae93c88b5b3ced5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-5557dc48ed930799858744",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-505264272be1a04c80ab7c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-ac6230bc3a8ab9228e5320",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-6d08b03d05b8181cb2ad9c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-41e924531134b83b7faecc",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-c5548e2a61452169d6807d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-6c2b04939db561a16e8987",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-00f265ab74692bb5656d84",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-e3d8d4f44ac573f507b040",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-66bd24c474a6e039f34711",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-443b621e708fe61aebadcd",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-26fbed4e68af4ef9b1e8ab",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-2e3dba34ae1d6b924765f7",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-b361787f3e6adc91e6e873",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-26183bceda53ddcfac80cf",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-b5f03bb9417c92ace804e8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-ded658c7b0c2247e8740c0",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-be3064cf353c8a3ce5ba97",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-c4d58e48f2684ab76b136c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-f45c58df83d622842c8a05",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-03f727a7b60bff320ff5e9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
+    },
+    {
+      "id": "openstates-2977a842cf66b3b4d6f1e9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-29T03:04:51Z"
     }
   ]
 }
