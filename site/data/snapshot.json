@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:38:08Z",
+  "generated_at": "2026-12-31T17:59:03Z",
   "live_collection_verified": true,
   "data_note": "Every record is published, date-labeled and source-linked. Public API integrations are enabled only after a successful runtime ingestion; gaps are not imputed.",
   "polls": [
@@ -92340,6 +92340,33 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-0a5f9d549f172f02bd7c32",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/ebd0ad41-269c-4d8e-936a-72fb96fc5268",
+      "identifier": "LD 1",
+      "session": "133",
+      "title": "An Act To Provide Emergency Heating Relief",
+      "topic": "Housing",
+      "subjects": [
+        "ENERGY ASSISTANCE",
+        "HEATING",
+        "HOUSING"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Work Session Held - TABLED",
+      "date": "2026-12-31",
+      "published_at": "2026-12-31",
+      "updated_at": "2026-12-31",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD1/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-62f9299015b91424f48d79",
       "source_id": "openstates",
       "type": "state_bill",
@@ -92429,6 +92456,106 @@
       "updated_at": "2026-12-30",
       "retrieved_at": "2026-12-31T09:38:06Z",
       "source_url": "https://openstates.org/az/bills/58th-1st-regular/HB2046/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-69ea5edbf288953f777872",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/6670db6d-625e-4890-b5d0-af8c49250925",
+      "identifier": "LD 24",
+      "session": "133",
+      "title": "An Act Regarding The Removal Of Certain Dams From Hydropower Projects",
+      "topic": "Representation",
+      "subjects": [
+        "DAMS",
+        "PROCEDURES",
+        "REMOVAL"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD24/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-3810081e1bd1d7f4a63925",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/7bb44231-c968-4761-9842-29b3b35b4631",
+      "identifier": "LD 32",
+      "session": "133",
+      "title": "An Act To Address The Long-Term Sustainability Of The Maine Guaranteed Access Reinsurance Association",
+      "topic": "Representation",
+      "subjects": [
+        "GUARANTEED ACCESS ASSOCIATION",
+        "INSURANCE PRACTICES",
+        "REINSURANCE"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD32/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-a86862ccebc600fb4f845b",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/d8817df3-077e-4786-a8a5-0672dd5aa65a",
+      "identifier": "S 3326",
+      "session": "194th",
+      "title": "An Act authorizing the town of Charlemont to continue the employment of fire department members Douglas Annear and Barry Purinton",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/S3326/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-63025016098df7417fed12",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/264379c4-c24a-4c74-8eab-31d6b5066ef9",
+      "identifier": "S 3325",
+      "session": "194th",
+      "title": "An Act authorizing the town of Heath to continue the employment of the fire chief",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/S3325/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -93119,6 +93246,1426 @@
       "updated_at": "2026-12-29",
       "retrieved_at": "2026-12-31T09:38:07Z",
       "source_url": "https://openstates.org/ar/bills/2027/SB16/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-fc634a6a575093a9157cc9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/b56ff4a3-5e75-4d6c-960f-31199d04e000",
+      "identifier": "H 5745",
+      "session": "194th",
+      "title": "An Act authorizing the city of New Bedford Retirement Board to provide certain retirement benefits to Lavar Gilbert",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Enacted and laid before the Governor",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/H5745/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-bd0fc94c4a2855346e9d15",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/47c5b19d-ef53-4927-ad3e-da552e376061",
+      "identifier": "LD 3",
+      "session": "133",
+      "title": "An Act To Improve Health Care In Maine",
+      "topic": "Healthcare",
+      "subjects": [
+        "DELIVERY",
+        "HEALTH CARE SERVICES",
+        "PROVISIONS REVISED"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD3/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-9e98f8aa3f715870616de5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/254938a7-79a5-4559-8ebf-0cf232d96252",
+      "identifier": "LD 18",
+      "session": "133",
+      "title": "An Act To Update The Laws Regarding The Voting Location Of A Resident Of An Unorganized Township",
+      "topic": "Elections",
+      "subjects": [
+        "ELECTIONS",
+        "UNORGANIZED TERRITORIES",
+        "VOTING PROCEDURES"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD18/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4bb7eafd25151bbcfcdcd3",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/7005cc3e-2acf-4f4f-82a8-887ca598cea6",
+      "identifier": "LD 13",
+      "session": "133",
+      "title": "An Act To Authorize A General Fund Bond Issue To Fund Mass Timber Manufacturing",
+      "topic": "Representation",
+      "subjects": [
+        "BOND ISSUES",
+        "NATURAL RESOURCES",
+        "TIMBER MANUFACTURING"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD13/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-657d3a921e93c5b7d5ca06",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/8e4409e3-23a8-4fc6-9426-251a2288636a",
+      "identifier": "LD 27",
+      "session": "133",
+      "title": "An Act Regarding The Use Of Artificial Intelligence By Health Plans In Prior Authorization Determinations",
+      "topic": "Representation",
+      "subjects": [
+        "HEALTH INSURANCE",
+        "INSURANCE",
+        "PRIOR AUTHORIZATION"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD27/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-980b27031bb9e24e8d05c6",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/0694661d-6112-4940-84dc-f2166b4d1666",
+      "identifier": "LD 35",
+      "session": "133",
+      "title": "An Act To Allow Private Employers To Establish An Employment Preference Policy For Military Spouses",
+      "topic": "Representation",
+      "subjects": [
+        "EMPLOYMENT PRACTICES",
+        "HIRING",
+        "MILITARY SPOUSES"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD35/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b725d988537f7e8e962a10",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/4496cfc2-a91a-4e51-aa8c-c9ec97eda3b7",
+      "identifier": "LD 26",
+      "session": "133",
+      "title": "An Act Regarding The Retirement Age For Certain Teachers",
+      "topic": "Representation",
+      "subjects": [
+        "RETIREMENT AGE",
+        "STATE RETIREMENT SYSTEM",
+        "TEACHERS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD26/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-54d29e699756d391f2065e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/e83760e3-be5e-4766-8cc9-285e79cda4e3",
+      "identifier": "LD 33",
+      "session": "133",
+      "title": "An Act To Increase The Property Tax Fairness Credit",
+      "topic": "Representation",
+      "subjects": [
+        "FAIRNESS CREDIT",
+        "INCREASED",
+        "PROPERTY TAX"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD33/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f29f6e7c0abc1694783007",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/16d8f206-c66c-4e05-a5b8-a9a946fc010d",
+      "identifier": "LD 21",
+      "session": "133",
+      "title": "An Act To Provide Voter Registration To Applicants For Hunting And Fishing Licenses",
+      "topic": "Representation",
+      "subjects": [
+        "ELECTIONS",
+        "HUNTING AND FISHING LICENSES",
+        "REGISTRATION OF VOTERS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD21/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e07652aa9426c900911ea1",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/4f97f566-70aa-42e4-b4ec-8df87f77ca0d",
+      "identifier": "LD 9",
+      "session": "133",
+      "title": "An Act To Improve Family Court Procedure By Establishing A Process For Issuing An Emergency Parental Rights And Responsibilities Order",
+      "topic": "Housing",
+      "subjects": [
+        "COURTS",
+        "FAMILY COURT",
+        "PROCEDURES"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD9/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-930c382d02f7e391743584",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/2406db65-9237-4e77-b715-eb8d33dc62f0",
+      "identifier": "LD 25",
+      "session": "133",
+      "title": "An Act To Appropriate Funds To The Department Of Environmental Protection, Lake Water Quality Restoration And Protection Fund",
+      "topic": "Representation",
+      "subjects": [
+        "LAKES",
+        "SURFACE WATER",
+        "WATER QUALITY FUND"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD25/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-eecfcbfcd939dd748d0ab2",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/f889ec6e-0ccc-4b75-9531-aa4577941a9a",
+      "identifier": "LD 15",
+      "session": "133",
+      "title": "An Act To Lower The Exclusion Amount For The Estate Tax And Create An Exclusion For Family Farms And Aquaculture, Fishing And Wood Harvesting Businesses",
+      "topic": "Representation",
+      "subjects": [
+        "ESTATE TAX",
+        "EXCLUSION AMOUNT",
+        "PROVISIONS REVISED"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD15/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-ff70573eb21d9084cea4ed",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/d2963f2f-3e6a-4b2a-b482-54c240002d43",
+      "identifier": "LD 4",
+      "session": "133",
+      "title": "An Act To Expand Pharmacists' Treatment Authority",
+      "topic": "Healthcare",
+      "subjects": [
+        "HEALTH CARE PERSONNEL",
+        "PHARMACISTS",
+        "SCOPE OF PRACTICE"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD4/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e3f373ee4cfc1911461d31",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/780940f6-9d03-4fc6-8909-10a5e2f5810c",
+      "identifier": "LD 28",
+      "session": "133",
+      "title": "An Act To Prevent Rent From Exceeding Cost-Of-Living Adjustment Increases For Veterans In Subsidized Housing",
+      "topic": "Housing",
+      "subjects": [
+        "BENEFITS",
+        "SUBSIDIZED HOUSING",
+        "VETERANS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD28/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-86c03e4977e52f647e6300",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/4d709cb8-550c-4ee7-836f-816b72cb437c",
+      "identifier": "LD 10",
+      "session": "133",
+      "title": "An Act To Change The Entrance Age Provisions For Student Enrollment In Kindergarten And Preschool",
+      "topic": "Education",
+      "subjects": [
+        "ENTRANCE AGE REQUIREMENTS",
+        "REVISED",
+        "SCHOOL POLICIES"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD10/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-24c469c5c9dafe3a680b4c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/b4c6298d-4ee4-439c-80e6-0927b7b3e03b",
+      "identifier": "LD 20",
+      "session": "133",
+      "title": "An Act To Prohibit Biological Females And Biological Males From Being Housed Together In Maine'S Correctional Facilities",
+      "topic": "Housing",
+      "subjects": [
+        "GENDER",
+        "HOUSING",
+        "PRISONERS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD20/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-98fcb7457820c1cf7f7b91",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/864492b6-186a-44df-a806-6f93f06a21ab",
+      "identifier": "LD 17",
+      "session": "133",
+      "title": "An Act To Prohibit Housing Discrimination Based On Source Of Income",
+      "topic": "Housing",
+      "subjects": [
+        "DISCRIMINATION",
+        "HOUSING",
+        "HUMAN RIGHTS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD17/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6ec7154ba60034481d2bce",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/a70683fa-56a9-40e5-9236-86d3d5aeda07",
+      "identifier": "LD 12",
+      "session": "133",
+      "title": "An Act To Require Reimbursement When A Municipality Hires Emergency Medical Services Personnel Whose Training Costs Were Incurred By Another Municipality",
+      "topic": "Representation",
+      "subjects": [
+        "EMERGENCY MEDICAL SERVICES",
+        "MUNICIPALITIES",
+        "PERSONNEL"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD12/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e6913180467b75d83488f9",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/706e6083-616a-4538-a19f-4c577c3a413e",
+      "identifier": "LD 23",
+      "session": "133",
+      "title": "An Act Directing The Department Of Education To Develop Pilot Programs To Establish Child Care Facilities In Selected School Administrative Units",
+      "topic": "Education",
+      "subjects": [
+        "DAY CARE PROGRAMS",
+        "PUBLIC SCHOOLS",
+        "SCHOOL PROGRAMS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD23/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-1b23198d8c74611c1422d4",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/26e444fe-df8c-4887-a2ce-0201ee82c23b",
+      "identifier": "LD 30",
+      "session": "133",
+      "title": "An Act To Improve Health Care Affordability And Strengthen Patient Access",
+      "topic": "Affordability",
+      "subjects": [
+        "AFFORDABILITY AND ACCESS",
+        "DELIVERY",
+        "HEALTH CARE SERVICES"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD30/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8929a2cd49e7634eca24b7",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/7d9d3045-57a9-40b2-b5c2-532dc3f8d0d5",
+      "identifier": "LD 16",
+      "session": "133",
+      "title": "An Act To Promote Homeownership Opportunities For Tenants",
+      "topic": "Housing",
+      "subjects": [
+        "HOUSING",
+        "RENTAL HOUSING",
+        "TENANT PURCHASES"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD16/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6c1d70be4766e7f3c377f8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/f1a07888-6ed5-4fb5-962f-a2cb7202df17",
+      "identifier": "LD 2",
+      "session": "133",
+      "title": "An Act Regarding Manufactured Housing Communities",
+      "topic": "Housing",
+      "subjects": [
+        "COMMUNITIES",
+        "HOUSING",
+        "MANUFACTURED HOUSING"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD2/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-1f62fa948c45eaa6845882",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/36908384-64c3-44c4-b158-d7cd4627c9cc",
+      "identifier": "LD 22",
+      "session": "133",
+      "title": "An Act To Amend The Charter Of The Kennebec Water District",
+      "topic": "Representation",
+      "subjects": [
+        "CHARTER CHANGES",
+        "KENNEBEC WATER DISTRICT",
+        "WATER DISTRICTS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD22/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-c846e8276066aba6f459d0",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/41040acb-73d7-40f4-87e8-9d4657931297",
+      "identifier": "LD 7",
+      "session": "133",
+      "title": "An Act To Support Paid Family And Medical Leave In Maine",
+      "topic": "Representation",
+      "subjects": [
+        "EMPLOYMENT PRACTICES",
+        "FAMILY AND MEDICAL LEAVE",
+        "LEAVE"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD7/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-9a9cc56e426c3b0150dff3",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/a3eaa055-80b1-4948-b572-bb70f3e44561",
+      "identifier": "LD 34",
+      "session": "133",
+      "title": "An Act To Include Employees Of The Maine Veterans' Homes In The State'S Group Health Plan",
+      "topic": "Representation",
+      "subjects": [
+        "HEALTH INSURANCE",
+        "INSURANCE",
+        "STATE EMPLOYEE HEALTH PLANS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD34/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b405c86ab7c8a4956c2e0d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/ce36348a-5022-457e-8c06-c62724bb82dd",
+      "identifier": "LD 29",
+      "session": "133",
+      "title": "An Act To Increase The Number Of Continuous Glucose Monitor Sensors Reimbursed Through Mainecare To 5 Per Month",
+      "topic": "Healthcare",
+      "subjects": [
+        "GLUCOSE MONITORS",
+        "MAINECARE",
+        "MEDICAID"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD29/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-26cac0bb89575fb05c120a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/ab347e19-5ebf-48a8-aad5-e6213729d3cc",
+      "identifier": "LD 8",
+      "session": "133",
+      "title": "An Act To Expand The School Bus Driver Workforce By Decreasing The Minimum Age To Operate A School Bus",
+      "topic": "Education",
+      "subjects": [
+        "DRIVERS LICENSES",
+        "MOTOR VEHICLES",
+        "SCHOOL BUS DRIVERS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD8/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-75691b8f50b31d41e8b24a",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/1a25c53d-7739-4785-80f2-5d442d17fd21",
+      "identifier": "LD 31",
+      "session": "133",
+      "title": "An Act To Increase The Homestead Property Tax Exemption And State Reimbursement",
+      "topic": "Representation",
+      "subjects": [
+        "$50,000",
+        "HOMESTEAD EXEMPTION",
+        "PROPERTY TAX"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD31/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-06577f02a42997f0180f85",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/0f737843-6640-4fc3-9590-9171196caa7b",
+      "identifier": "LD 19",
+      "session": "133",
+      "title": "Resolve, To Name The Bridge Between Mexico And Rumford Over The Swift River The Henry F. Schmersal Bridge",
+      "topic": "Representation",
+      "subjects": [
+        "BRIDGES",
+        "NAMES",
+        "ROADS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD19/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-aa333a744de26c738a3f23",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/c4dd2254-8d84-4cfb-b026-0ec83e2089cb",
+      "identifier": "LD 5",
+      "session": "133",
+      "title": "Resolve, To Support A Sustainable Behavioral Health Workforce",
+      "topic": "Representation",
+      "subjects": [
+        "MENTAL HEALTH SERVICES",
+        "PERSONNEL",
+        "PLANNING"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD5/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-cb0b797a665b6aea74a343",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/c850dea5-bee1-4d54-b37d-a9ee3ed5ca00",
+      "identifier": "LD 14",
+      "session": "133",
+      "title": "An Act To End Qualified Immunity For Law Enforcement Officers And For Prosecutors",
+      "topic": "Representation",
+      "subjects": [
+        "LIABILITY",
+        "QUALIFIED IMMUNITY",
+        "TORTS"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD14/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-936bf14aa7f9bd015ac7f4",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/5229e4ab-da6c-44c7-a32e-7c9dfdee4445",
+      "identifier": "LD 6",
+      "session": "133",
+      "title": "An Act To Provide The Mayne Maliseet First Nation People With The Same Rights And Benefits As Other Maine Tribes",
+      "topic": "Representation",
+      "subjects": [
+        "MAYNE MALISEET FIRST NATION",
+        "NATIVE AMERICANS",
+        "RELATIONS WITH STATE"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD6/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-f54ed3cc3a113a9c24dec6",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/ef455ebf-a3f6-4645-9e48-b40b3bf5ed69",
+      "identifier": "LD 36",
+      "session": "133",
+      "title": "An Act Regarding Compensation Pursuant To The Maine Workers' Compensation Act Of 1992 In The Event Of A Work-Related Fatality",
+      "topic": "Representation",
+      "subjects": [
+        "BENEFITS",
+        "WORK-RELATED FATALITIES",
+        "WORKERS COMPENSATION"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD36/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-3a575c1ba414b843ae0790",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "external_id": "ocd-bill/603c470f-83f4-4edb-a6df-9048d12f85be",
+      "identifier": "LD 11",
+      "session": "133",
+      "title": "Resolve, To Study Jail Funding",
+      "topic": "Representation",
+      "subjects": [
+        "JAILS",
+        "STATE FUNDING",
+        "STUDY"
+      ],
+      "classification": [
+        "bill"
+      ],
+      "action": "Latest action not reported",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:58:59Z",
+      "source_url": "https://openstates.org/me/bills/133/LD11/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e66540bebe940bd0c55068",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/d62eb31d-98b5-403c-9516-38dd04aed714",
+      "identifier": "SD 4448",
+      "session": "194th",
+      "title": "LGBT Aging Commission 25 - 26 Biennial Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4448/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b21be70521be033d182a23",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/77266c91-2ba5-45e3-b27e-31cc6ccd1072",
+      "identifier": "HD 6662",
+      "session": "194th",
+      "title": "MassDevelopment FY2026 Annual Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6662/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-b06f87a05070905ed5e539",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/fa9e7066-395a-4a51-ad99-ec3531282394",
+      "identifier": "SD 4446",
+      "session": "194th",
+      "title": "MassHealth FY26 Caseload and Utilization Methodology Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4446/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8fa2d14a26916d7985fab8",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/a7dfe03a-9756-485c-ac2d-5d26e49f09b2",
+      "identifier": "HD 6672",
+      "session": "194th",
+      "title": "NDAO Annual Report of Interceptions",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6672/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-53617ed3658389b9e90413",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/ce200369-a25e-40ed-a449-0216e152cb27",
+      "identifier": "HD 6663",
+      "session": "194th",
+      "title": "FY2027 2E Twenty-First Century Education Trust Fund Schedule",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6663/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-2556e11e7d22a765f99614",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/7d44a4e3-3d7a-4648-8e22-0c8577c47c99",
+      "identifier": "SD 4449",
+      "session": "194th",
+      "title": "Bristol County Women’s Center Complete Inspection Package 12-29-26",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4449/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-d4073922e0711973f982b5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/237e72c1-9176-439e-ab85-d75e8e78c456",
+      "identifier": "HD 6661",
+      "session": "194th",
+      "title": "FY25 Hate Crimes Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6661/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-e12b27964dfd72cb221f19",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/bf9e5c4c-a4a3-4627-b6ae-c03058f84eab",
+      "identifier": "HD 6671",
+      "session": "194th",
+      "title": "Massachusetts Cultural Facilities Fund FY2026 Annual Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6671/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4baad22add6a460da35db1",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/03702a02-4aba-47e9-b715-9f500f89f63e",
+      "identifier": "HD 6667",
+      "session": "194th",
+      "title": "Bi-Weekly EA Shelter Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6667/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-0029816e036bb1fa3deeaa",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/137689b8-aa2d-4742-8db6-52b787daefff",
+      "identifier": "HD 6665",
+      "session": "194th",
+      "title": "FY2027 2E Genocide Education Trust Fund Schedule",
+      "topic": "Education",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6665/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-4bf143375e4d6a56be28cd",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/3c612648-1388-4f1a-bff5-3f7c051247e8",
+      "identifier": "SD 4445",
+      "session": "194th",
+      "title": "MassHealth Direct Negotiations 2026 Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4445/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-20afff2abbe975170eb437",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/0827d5dc-0574-48aa-b246-22ec409a428f",
+      "identifier": "H 5760",
+      "session": "194th",
+      "title": "An Act relative to professional employer organizations",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Passed to be engrossed",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/H5760/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-c40cc06b91664f50173c58",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/ed3f57ac-b3d9-4e93-a00d-e7eaa49d0c22",
+      "identifier": "HD 6668",
+      "session": "194th",
+      "title": "Bi-Weekly EA Shelter Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6668/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-bb58223479de9c132eea15",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/e8a9d56f-770f-4671-800b-d6850cc15efc",
+      "identifier": "SD 4450",
+      "session": "194th",
+      "title": "Bristol County Modular Building Complete Inspection Package 12-29-26",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4450/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-31c39ccf5aafe17001ce4e",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/99b8e707-eab0-421f-a048-72e639fca044",
+      "identifier": "HD 6664",
+      "session": "194th",
+      "title": "FY2027 2E Civics Project Trust Fund Schedule",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6664/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-1fbcdf184c9474bf32d131",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/2e6ac110-1e34-4f9d-983d-7cb5cbc0a205",
+      "identifier": "HD 6670",
+      "session": "194th",
+      "title": "2025 Annual Report from the Panel on Justice-Involved Women",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6670/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-587e5cb1d4f32d7dbb2416",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/d8cbce0c-08c5-4330-9110-88aba76819bb",
+      "identifier": "SD 4452",
+      "session": "194th",
+      "title": "Bristol County Jail and House of Correction Complete Inspection Package 12-29-26",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:02Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4452/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-fec343cb52f8189a7c620c",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/5d1e0867-542e-4973-ad4b-2e2836c7b3ee",
+      "identifier": "HD 6669",
+      "session": "194th",
+      "title": "Grants to support  improvements in reproductive health access, infrastructure and security in Massachusetts",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6669/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6e6f6d23372a0687c291ab",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/762750f6-2952-412c-aae0-6d1aba214e49",
+      "identifier": "HD 6660",
+      "session": "194th",
+      "title": "Childhood Trauma Task Force (CTTF) 2026 Annual Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6660/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-354f6f9ffae70d800416a2",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/e1c4d84c-17f5-46bf-9bf4-17b56bab8714",
+      "identifier": "SD 4453",
+      "session": "194th",
+      "title": "Senate Committee on Ethics Report on its Activities for the 2025-2026 Legislative Session",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4453/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-efc69ab2e9c667720c396b",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/87c50994-7c64-4dbb-980b-1762f2419e57",
+      "identifier": "SD 4451",
+      "session": "194th",
+      "title": "Holyoke Veterans Home Construction 2026 Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4451/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-8e867be71f329266c67da0",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/e068db96-76bb-44ba-9a1b-210895adc459",
+      "identifier": "HD 6666",
+      "session": "194th",
+      "title": "FY27 2E STEM Pipeline Trust Fund Schedule",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/HD6666/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -94337,6 +95884,190 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
+      "id": "openstates-2c85b49b752bfe48627730",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/7abce3f8-a3f0-4f06-992e-a7a4fff6c64c",
+      "identifier": "H 5757",
+      "session": "194th",
+      "title": "An Act further extending the time for issuing certain licenses for the sale of alcoholic beverages to be drunk on the premises in the town of Hanover",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Read; and placed in the Orders of the Day for the next session",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/H5757/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-362b715b2ec589f5cb2e3b",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/058bfc4e-5454-485f-b108-f6296bf62eb0",
+      "identifier": "SD 4444",
+      "session": "194th",
+      "title": "Children and Family Legal Representation Trust Fund 2026 Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4444/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-45b49cc169fa878ccbc48d",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/c48d6cdd-424c-4fa6-a398-342c863b4a15",
+      "identifier": "SD 4443",
+      "session": "194th",
+      "title": "Massachusetts Life Sciences Center's FY26 Annual Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4443/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-986be12a2580d7339f2281",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/675ad8c2-bdd1-48e1-b630-2436cf548c90",
+      "identifier": "S 3332",
+      "session": "194th",
+      "title": "An Act improving campaign finance reporting for statewide ballot questions",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Reported on S2916",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/S3332/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-11ac49057c2ef06104f703",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/b0ca749f-fcb7-4204-a623-b9a32400a8e7",
+      "identifier": "S 3327",
+      "session": "194th",
+      "title": "Amendment S.3327",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "See H5539",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/S3327/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-60228536d0bf71458e94c5",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/b84843d4-c596-4523-a35e-f2cc72462341",
+      "identifier": "SD 4441",
+      "session": "194th",
+      "title": "Office of Performance Management and Oversight FY26 Annual Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD4441/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6cd7eb9ab5933ff1c98b46",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/8f23a9e8-3401-470e-ae6d-86baa114815a",
+      "identifier": "S 3333",
+      "session": "194th",
+      "title": "An Act promoting pet equity, treatment and safety",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Reported on S3028",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/S3333/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-6349c5466d6d4097778e60",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/014dad7d-63c0-47a9-a41a-97da0ca57b73",
+      "identifier": "S 3329",
+      "session": "194th",
+      "title": "An Act to build resilience for Massachusetts communities",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "bill"
+      ],
+      "action": "Reported on S3064",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/S3329/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
       "id": "openstates-9928ea258e5f2d551ebee2",
       "source_id": "openstates",
       "type": "state_bill",
@@ -95112,7 +96843,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
+      "retrieved_at": "2026-12-31T17:59:03Z",
       "source_url": "https://openstates.org/ma/bills/194th/HD6658/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -95135,7 +96866,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
+      "retrieved_at": "2026-12-31T17:59:03Z",
       "source_url": "https://openstates.org/ma/bills/194th/HD6659/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -95158,7 +96889,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
+      "retrieved_at": "2026-12-31T17:59:03Z",
       "source_url": "https://openstates.org/ma/bills/194th/HD6657/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -95181,7 +96912,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
+      "retrieved_at": "2026-12-31T17:59:03Z",
       "source_url": "https://openstates.org/ma/bills/194th/HD6651/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -95204,7 +96935,7 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
+      "retrieved_at": "2026-12-31T17:59:03Z",
       "source_url": "https://openstates.org/ma/bills/194th/HD6652/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -95227,31 +96958,8 @@
       "date": "2026-12-24",
       "published_at": "2026-12-24",
       "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
+      "retrieved_at": "2026-12-31T17:59:03Z",
       "source_url": "https://openstates.org/ma/bills/194th/HD6649/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-2c85b49b752bfe48627730",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "MA",
-      "jurisdiction": "Massachusetts",
-      "external_id": "ocd-bill/7abce3f8-a3f0-4f06-992e-a7a4fff6c64c",
-      "identifier": "H 5757",
-      "session": "194th",
-      "title": "An Act further extending the time for issuing certain licenses for the sale of alcoholic beverages to be drunk on the premises in the town of Hanover",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Passed to be engrossed",
-      "date": "2026-12-24",
-      "published_at": "2026-12-24",
-      "updated_at": "2026-12-24",
-      "retrieved_at": "2026-12-26T11:08:53Z",
-      "source_url": "https://openstates.org/ma/bills/194th/H5757/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -112852,29 +114560,6 @@
       "updated_at": "2026-12-17",
       "retrieved_at": "2026-12-18T22:14:14Z",
       "source_url": "https://openstates.org/ma/bills/194th/H5746/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
-      "id": "openstates-fc634a6a575093a9157cc9",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "MA",
-      "jurisdiction": "Massachusetts",
-      "external_id": "ocd-bill/b56ff4a3-5e75-4d6c-960f-31199d04e000",
-      "identifier": "H 5745",
-      "session": "194th",
-      "title": "An Act authorizing the city of New Bedford Retirement Board to provide certain retirement benefits to Lavar Gilbert",
-      "topic": "Representation",
-      "subjects": [],
-      "classification": [
-        "bill"
-      ],
-      "action": "Read; and placed in the Orders of the Day for the next session",
-      "date": "2026-12-17",
-      "published_at": "2026-12-17",
-      "updated_at": "2026-12-17",
-      "retrieved_at": "2026-12-26T11:08:53Z",
-      "source_url": "https://openstates.org/ma/bills/194th/H5745/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -141661,33 +143346,6 @@
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
-      "id": "openstates-0a5f9d549f172f02bd7c32",
-      "source_id": "openstates",
-      "type": "state_bill",
-      "state": "ME",
-      "jurisdiction": "Maine",
-      "external_id": "ocd-bill/ebd0ad41-269c-4d8e-936a-72fb96fc5268",
-      "identifier": "LD 1",
-      "session": "133",
-      "title": "An Act To Provide Emergency Heating Relief",
-      "topic": "Housing",
-      "subjects": [
-        "ENERGY ASSISTANCE",
-        "HEATING",
-        "HOUSING"
-      ],
-      "classification": [
-        "bill"
-      ],
-      "action": "In concurrence. ORDERED SENT FORTHWITH.",
-      "date": "2026-12-02",
-      "published_at": "2026-12-02",
-      "updated_at": "2026-12-15",
-      "retrieved_at": "2026-12-29T12:52:33Z",
-      "source_url": "https://openstates.org/me/bills/133/LD1/",
-      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
-    },
-    {
       "id": "openstates-4f3a8fc474256b92b7b2ff",
       "source_id": "openstates",
       "type": "state_bill",
@@ -141706,7 +143364,7 @@
       "date": "2026-12-02",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-29T12:52:33Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/me/bills/133/SP4/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -141729,7 +143387,7 @@
       "date": "2026-12-02",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-29T12:52:33Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/me/bills/133/SP2/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -141752,7 +143410,7 @@
       "date": "2026-12-02",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-29T12:52:33Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/me/bills/133/SP3/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -141775,7 +143433,7 @@
       "date": "2026-12-02",
       "published_at": "2026-12-02",
       "updated_at": "2026-12-02",
-      "retrieved_at": "2026-12-29T12:52:33Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/me/bills/133/HP2/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -234434,7 +236092,7 @@
       "date": "2026-08-05",
       "published_at": "2026-08-05",
       "updated_at": "2026-12-10",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026s1/HB2100/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -234465,7 +236123,7 @@
       "date": "2026-08-05",
       "published_at": "2026-08-05",
       "updated_at": "2026-12-10",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026s1/HB2101/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -234736,7 +236394,7 @@
       "date": "2026-08-03",
       "published_at": "2026-08-03",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026s1/SB2102/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -234767,7 +236425,7 @@
       "date": "2026-08-03",
       "published_at": "2026-08-03",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026s1/SB2101/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -234799,7 +236457,7 @@
       "date": "2026-08-03",
       "published_at": "2026-08-03",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026s1/SB2100/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -234835,7 +236493,7 @@
       "date": "2026-08-03",
       "published_at": "2026-08-03",
       "updated_at": "2026-11-26",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026s1/HB2102/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -258630,7 +260288,7 @@
       "date": "2026-06-03",
       "published_at": "2026-06-03",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR289/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -259463,7 +261121,7 @@
       "date": "2026-06-02",
       "published_at": "2026-06-02",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR393/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -260192,7 +261850,7 @@
       "date": "2026-06-01",
       "published_at": "2026-06-01",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR202/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -260215,7 +261873,7 @@
       "date": "2026-06-01",
       "published_at": "2026-06-01",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR351/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -260238,7 +261896,7 @@
       "date": "2026-06-01",
       "published_at": "2026-06-01",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR183/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -260261,7 +261919,7 @@
       "date": "2026-06-01",
       "published_at": "2026-06-01",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR328/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -260284,7 +261942,7 @@
       "date": "2026-06-01",
       "published_at": "2026-06-01",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR325/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -263023,7 +264681,7 @@
       "date": "2026-05-28",
       "published_at": "2026-05-28",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR149/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -263046,7 +264704,7 @@
       "date": "2026-05-28",
       "published_at": "2026-05-28",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR163/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264786,7 +266444,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB754/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264821,7 +266479,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB889/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264851,7 +266509,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB406/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264887,7 +266545,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1526/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264923,7 +266581,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB121/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264956,7 +266614,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB501/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -264990,7 +266648,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB991/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265021,7 +266679,7 @@
       "date": "2026-05-26",
       "published_at": "2026-05-26",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB396/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265148,7 +266806,7 @@
       "date": "2026-05-25",
       "published_at": "2026-05-25",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR300/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265642,7 +267300,7 @@
       "date": "2026-05-21",
       "published_at": "2026-05-21",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR293/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265948,7 +267606,7 @@
       "date": "2026-05-21",
       "published_at": "2026-05-21",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR174/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265971,7 +267629,7 @@
       "date": "2026-05-21",
       "published_at": "2026-05-21",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR229/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -265994,7 +267652,7 @@
       "date": "2026-05-21",
       "published_at": "2026-05-21",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR240/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -266017,7 +267675,7 @@
       "date": "2026-05-21",
       "published_at": "2026-05-21",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR170/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -266040,7 +267698,7 @@
       "date": "2026-05-21",
       "published_at": "2026-05-21",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR218/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -266296,7 +267954,7 @@
       "date": "2026-05-20",
       "published_at": "2026-05-20",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR117/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -271735,7 +273393,7 @@
       "date": "2026-05-12",
       "published_at": "2026-05-12",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB498/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -271767,7 +273425,7 @@
       "date": "2026-05-12",
       "published_at": "2026-05-12",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1156/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -271799,7 +273457,7 @@
       "date": "2026-05-12",
       "published_at": "2026-05-12",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB313/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272749,7 +274407,7 @@
       "date": "2026-05-11",
       "published_at": "2026-05-11",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR108/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -272772,7 +274430,7 @@
       "date": "2026-05-11",
       "published_at": "2026-05-11",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR97/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -277558,7 +279216,7 @@
       "date": "2026-04-30",
       "published_at": "2026-04-30",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR198/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -281137,7 +282795,7 @@
       "date": "2026-04-24",
       "published_at": "2026-04-24",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR183/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -281185,7 +282843,7 @@
       "date": "2026-04-24",
       "published_at": "2026-04-24",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR173/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -281208,7 +282866,7 @@
       "date": "2026-04-24",
       "published_at": "2026-04-24",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR169/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -282246,7 +283904,7 @@
       "date": "2026-04-22",
       "published_at": "2026-04-22",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR164/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -282269,7 +283927,7 @@
       "date": "2026-04-22",
       "published_at": "2026-04-22",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR153/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -282825,7 +284483,7 @@
       "date": "2026-04-20",
       "published_at": "2026-04-20",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR74/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -282848,7 +284506,7 @@
       "date": "2026-04-20",
       "published_at": "2026-04-20",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR61/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -283384,7 +285042,7 @@
       "date": "2026-04-17",
       "published_at": "2026-04-17",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR147/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -284037,7 +285695,7 @@
       "date": "2026-04-17",
       "published_at": "2026-04-17",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR126/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -286775,7 +288433,7 @@
       "date": "2026-04-14",
       "published_at": "2026-04-14",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB756/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -286811,7 +288469,7 @@
       "date": "2026-04-14",
       "published_at": "2026-04-14",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB385/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -286844,7 +288502,7 @@
       "date": "2026-04-14",
       "published_at": "2026-04-14",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1095/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -288223,7 +289881,7 @@
       "date": "2026-04-13",
       "published_at": "2026-04-13",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1223/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -294071,7 +295729,7 @@
       "date": "2026-04-08",
       "published_at": "2026-04-08",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR88/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -294101,7 +295759,7 @@
       "date": "2026-04-08",
       "published_at": "2026-04-08",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1083/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -294633,7 +296291,7 @@
       "date": "2026-04-07",
       "published_at": "2026-04-07",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1233/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -298012,7 +299670,7 @@
       "date": "2026-04-01",
       "published_at": "2026-04-01",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR67/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -298950,7 +300608,7 @@
       "date": "2026-03-31",
       "published_at": "2026-03-31",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1257/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -300314,7 +301972,7 @@
       "date": "2026-03-30",
       "published_at": "2026-03-30",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR40/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -301098,7 +302756,7 @@
       "date": "2026-03-27",
       "published_at": "2026-03-27",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR57/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -302633,7 +304291,7 @@
       "date": "2026-03-25",
       "published_at": "2026-03-25",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR42/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -303325,7 +304983,7 @@
       "date": "2026-03-25",
       "published_at": "2026-03-25",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR49/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -309704,7 +311362,7 @@
       "date": "2026-03-23",
       "published_at": "2026-03-23",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/SR13/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -311873,7 +313531,7 @@
       "date": "2026-03-19",
       "published_at": "2026-03-19",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR21/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -311896,7 +313554,7 @@
       "date": "2026-03-19",
       "published_at": "2026-03-19",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR30/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -311919,7 +313577,7 @@
       "date": "2026-03-19",
       "published_at": "2026-03-19",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR28/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -315149,7 +316807,7 @@
       "date": "2026-03-13",
       "published_at": "2026-03-13",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SJ1/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -316264,7 +317922,7 @@
       "date": "2026-03-12",
       "published_at": "2026-03-12",
       "updated_at": "2026-11-03",
-      "retrieved_at": "2026-12-29T12:52:32Z",
+      "retrieved_at": "2026-12-31T17:58:58Z",
       "source_url": "https://openstates.org/la/bills/2026/HR8/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -316908,7 +318566,7 @@
       "date": "2026-03-11",
       "published_at": "2026-03-11",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB390/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318786,7 +320444,7 @@
       "date": "2026-03-09",
       "published_at": "2026-03-09",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB379/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318822,7 +320480,7 @@
       "date": "2026-03-09",
       "published_at": "2026-03-09",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB364/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -318854,7 +320512,7 @@
       "date": "2026-03-09",
       "published_at": "2026-03-09",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB949/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330717,7 +332375,7 @@
       "date": "2026-02-23",
       "published_at": "2026-02-23",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB574/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -330753,7 +332411,7 @@
       "date": "2026-02-23",
       "published_at": "2026-02-23",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB589/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333646,7 +335304,7 @@
       "date": "2026-02-16",
       "published_at": "2026-02-16",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1475/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333786,7 +335444,7 @@
       "date": "2026-02-15",
       "published_at": "2026-02-15",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1588/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -333816,7 +335474,7 @@
       "date": "2026-02-15",
       "published_at": "2026-02-15",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB979/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -334251,7 +335909,7 @@
       "date": "2026-02-13",
       "published_at": "2026-02-13",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB1476/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336568,7 +338226,7 @@
       "date": "2026-02-10",
       "published_at": "2026-02-10",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB500/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336604,7 +338262,7 @@
       "date": "2026-02-10",
       "published_at": "2026-02-10",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB836/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336638,7 +338296,7 @@
       "date": "2026-02-10",
       "published_at": "2026-02-10",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:13Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB499/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -336674,7 +338332,7 @@
       "date": "2026-02-10",
       "published_at": "2026-02-10",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/SB574/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -343952,7 +345610,7 @@
       "date": "2026-01-24",
       "published_at": "2026-01-24",
       "updated_at": "2026-11-04",
-      "retrieved_at": "2026-12-18T22:14:14Z",
+      "retrieved_at": "2026-12-31T17:58:59Z",
       "source_url": "https://openstates.org/md/bills/2026/HB369/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
@@ -357007,6 +358665,29 @@
       "updated_at": "2026-12-19",
       "retrieved_at": "2026-12-19T08:10:59Z",
       "source_url": "https://openstates.org/pa/bills/2025-2026/SB715/",
+      "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
+    },
+    {
+      "id": "openstates-260ad8e82b17acbb8d0244",
+      "source_id": "openstates",
+      "type": "state_bill",
+      "state": "MA",
+      "jurisdiction": "Massachusetts",
+      "external_id": "ocd-bill/49650445-81c6-4631-9391-4edcdd675ca2",
+      "identifier": "SD 3388",
+      "session": "194th",
+      "title": "Children and Family Legal Representation Trust Fund 2025 Report",
+      "topic": "Representation",
+      "subjects": [],
+      "classification": [
+        "proposed bill"
+      ],
+      "action": "Placed on file",
+      "date": "2025-11-17",
+      "published_at": "2025-11-17",
+      "updated_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T17:59:03Z",
+      "source_url": "https://openstates.org/ma/bills/194th/SD3388/",
       "note": "State bill or resolution with a documented legislative action; introduction or action does not mean enactment or public support."
     },
     {
@@ -393743,9 +395424,9 @@
       "id": "pollresults",
       "name": "PollResults.org structured poll feed",
       "status": "operational",
-      "last_success": "2026-12-31T09:38:05Z",
+      "last_success": "2026-12-31T17:58:58Z",
       "url": "https://pollresults.org/",
-      "last_attempt": "2026-12-31T09:38:05Z",
+      "last_attempt": "2026-12-31T17:58:58Z",
       "last_error": null
     },
     {
@@ -393754,7 +395435,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-12-18T01:34:50Z",
       "url": "https://votehub.com/polls/api/",
-      "last_attempt": "2026-12-31T09:38:02Z",
+      "last_attempt": "2026-12-31T17:58:55Z",
       "last_error": "HTTP Error 410: Gone"
     },
     {
@@ -393772,7 +395453,7 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:38Z",
       "url": "https://api.open.fec.gov/developers/",
-      "last_attempt": "2026-12-31T09:38:05Z",
+      "last_attempt": "2026-12-31T17:58:58Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
@@ -393781,16 +395462,16 @@
       "status": "temporarily-unavailable",
       "last_success": "2026-10-15T18:59:40Z",
       "url": "https://api.congress.gov/",
-      "last_attempt": "2026-12-31T09:38:06Z",
+      "last_attempt": "2026-12-31T17:58:58Z",
       "last_error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "openstates",
       "name": "OpenStates state-legislation API",
       "status": "operational",
-      "last_success": "2026-12-31T09:38:08Z",
+      "last_success": "2026-12-31T17:59:03Z",
       "url": "https://docs.openstates.org/api-v3/",
-      "last_attempt": "2026-12-31T09:38:08Z",
+      "last_attempt": "2026-12-31T17:59:03Z",
       "last_error": null
     },
     {
@@ -393817,496 +395498,6 @@
   ],
   "feed_freshness": "recent-success",
   "harvest": [
-    {
-      "id": "openstates-21070993bc3dd46947ad90",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-28T19:15:50Z"
-    },
-    {
-      "id": "openstates-4e2a36fc7d575b3cca7fff",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-2fe12c76e825d26c35cfcd",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-6fa09d16e6cf76f6d3204b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-b71084ccc65932da5d50a4",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-91df50411599d6037f95ff",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-1af9ed60f257c8d8c2e153",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-450761dd25fc02d617bb5e",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-7c6ef6de47658b77ce639c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-31227de8ac6973e07cc770",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-73c33a6eb4607fc4728b15",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-35e356469d5830ab661d74",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-21b540e0e813420f9e187f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-7b45dd5076fe783fbaac9a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-7de9641d5e80020ccbecca",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-ae138cd13d989e453b3d97",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-9e86dd5b4c570158106fa8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-46c130bae93c88b5b3ced5",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-5557dc48ed930799858744",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-505264272be1a04c80ab7c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-ac6230bc3a8ab9228e5320",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-6d08b03d05b8181cb2ad9c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-41e924531134b83b7faecc",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-c5548e2a61452169d6807d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-6c2b04939db561a16e8987",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-00f265ab74692bb5656d84",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-e3d8d4f44ac573f507b040",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-66bd24c474a6e039f34711",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-443b621e708fe61aebadcd",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-26fbed4e68af4ef9b1e8ab",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-2e3dba34ae1d6b924765f7",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-b361787f3e6adc91e6e873",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-26183bceda53ddcfac80cf",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-b5f03bb9417c92ace804e8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-ded658c7b0c2247e8740c0",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-be3064cf353c8a3ce5ba97",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-c4d58e48f2684ab76b136c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-f45c58df83d622842c8a05",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-03f727a7b60bff320ff5e9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-2977a842cf66b3b4d6f1e9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-29T03:04:51Z"
-    },
-    {
-      "id": "openstates-401b956e61b1bc70d3ec29",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-b324999353b8401a3ba9d8",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-67f579a0cb59f26e89cd53",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-3c25a725d4d60eba9cc045",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-7decb74c6d5e850a9a1deb",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-c41574e8a8c4f7a468124f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-8fa040166cdf0d5af6abf9",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-e72eed293edb4b28bcd763",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-2689b709d5f519fc14e3bb",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-82c8a988783c941dddd310",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-f682340902c7bc9d26a1bb",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-3c1e50569d21f4a0eca33c",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-1d068ffa908304f6180a85",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-cc1de9d12f41acdc1e9864",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-1b60f21b42bc5750116515",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-3bcb9673a7c1cd9865627b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-a7817c42f4c01c58797628",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-a61bfe64fa195e700eaddf",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-fa8a616cfc2a02e11ccc47",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-c4f0db6d8b4453eb115e1b",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-5e74817916f6cda33bc83a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-7a0d039e379eee780ecbf3",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-033b0e70e69ce8b8dc292d",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-f3d5978ed6553973bb4b87",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-b82d1ec5a8efe89fbb21ab",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-fdbd1089d8d92e478d5731",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-6fd8f92793bbbe67d69042",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "revised",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-00929b2621db014c20ff4f",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-7dd44a507bde6ac25ab30a",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
-    {
-      "id": "openstates-011e82845f4b423ead3baf",
-      "kind": "legislation",
-      "source_id": "openstates",
-      "change": "new",
-      "collected_at": "2026-12-30T02:50:10Z"
-    },
     {
       "id": "openstates-9ef324a70ec0e9d7248d42",
       "kind": "legislation",
@@ -395566,6 +396757,496 @@
       "source_id": "openstates",
       "change": "new",
       "collected_at": "2026-12-31T09:38:08Z"
+    },
+    {
+      "id": "openstates-0a5f9d549f172f02bd7c32",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-69ea5edbf288953f777872",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-3810081e1bd1d7f4a63925",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-bd0fc94c4a2855346e9d15",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-9e98f8aa3f715870616de5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-4bb7eafd25151bbcfcdcd3",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-657d3a921e93c5b7d5ca06",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-980b27031bb9e24e8d05c6",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-b725d988537f7e8e962a10",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-54d29e699756d391f2065e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-f29f6e7c0abc1694783007",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-e07652aa9426c900911ea1",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-930c382d02f7e391743584",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-eecfcbfcd939dd748d0ab2",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-ff70573eb21d9084cea4ed",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-e3f373ee4cfc1911461d31",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-86c03e4977e52f647e6300",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-24c469c5c9dafe3a680b4c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-98fcb7457820c1cf7f7b91",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-6ec7154ba60034481d2bce",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-e6913180467b75d83488f9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-1b23198d8c74611c1422d4",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-8929a2cd49e7634eca24b7",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-6c1d70be4766e7f3c377f8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-1f62fa948c45eaa6845882",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-c846e8276066aba6f459d0",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-9a9cc56e426c3b0150dff3",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-b405c86ab7c8a4956c2e0d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-26cac0bb89575fb05c120a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-75691b8f50b31d41e8b24a",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-06577f02a42997f0180f85",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-aa333a744de26c738a3f23",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-cb0b797a665b6aea74a343",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-936bf14aa7f9bd015ac7f4",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-f54ed3cc3a113a9c24dec6",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-3a575c1ba414b843ae0790",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-a86862ccebc600fb4f845b",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-e66540bebe940bd0c55068",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-63025016098df7417fed12",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-fc634a6a575093a9157cc9",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-b21be70521be033d182a23",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-b06f87a05070905ed5e539",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-8fa2d14a26916d7985fab8",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-53617ed3658389b9e90413",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-2556e11e7d22a765f99614",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-d4073922e0711973f982b5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-e12b27964dfd72cb221f19",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-4baad22add6a460da35db1",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-0029816e036bb1fa3deeaa",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-4bf143375e4d6a56be28cd",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-20afff2abbe975170eb437",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-c40cc06b91664f50173c58",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-bb58223479de9c132eea15",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-31c39ccf5aafe17001ce4e",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-1fbcdf184c9474bf32d131",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-587e5cb1d4f32d7dbb2416",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-fec343cb52f8189a7c620c",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-6e6f6d23372a0687c291ab",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-354f6f9ffae70d800416a2",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-efc69ab2e9c667720c396b",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-8e867be71f329266c67da0",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-362b715b2ec589f5cb2e3b",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-45b49cc169fa878ccbc48d",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-986be12a2580d7339f2281",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-2c85b49b752bfe48627730",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "revised",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-11ac49057c2ef06104f703",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-60228536d0bf71458e94c5",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-6cd7eb9ab5933ff1c98b46",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-6349c5466d6d4097778e60",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
+    },
+    {
+      "id": "openstates-260ad8e82b17acbb8d0244",
+      "kind": "legislation",
+      "source_id": "openstates",
+      "change": "new",
+      "collected_at": "2026-12-31T17:59:03Z"
     }
   ]
 }
